@@ -4,5 +4,6 @@
    <name>2.1.6-Impresión_Hoja_Vida_Plantilla</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>7129f388-d59f-4ee0-846f-8902ac63d049</testCaseGuid>
 </TestCaseEntity>

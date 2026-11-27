@@ -10,10 +10,11 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//div[2]/div/div/table/tbody/tr/td[2]/span</value>
+         <value>//div[2]/div/div[1]/table/tbody/tr[1]/td[2]/span</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,6 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
+      <webElementGuid>8fdf242d-6f60-462f-a6dc-46256032349a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -28,6 +30,7 @@
       <name>class</name>
       <type>Main</type>
       <value>valor_campo_estandar</value>
+      <webElementGuid>bf368859-9f94-45a7-9a7c-32a8dbeec331</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,6 +38,7 @@
       <name>text</name>
       <type>Main</type>
       <value>20139    - Abogado</value>
+      <webElementGuid>ba82ee3b-1a88-4470-a0e1-138d3a8dee28</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +46,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_listadoDescripcionCargo:tabla_puesto_data&quot;)/tr[@class=&quot;ui-widget-content ui-datatable-even ui-datatable-selectable fila_tabla_ace ui-state-hover&quot;]/td[2]/span[@class=&quot;valor_campo_estandar&quot;]</value>
+      <webElementGuid>db8ff525-4a89-4c54-9c7d-798feb3f689d</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -49,6 +54,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//tbody[@id='form_listadoDescripcionCargo:tabla_puesto_data']/tr/td[2]/span</value>
+      <webElementGuid>06d29e95-3838-478f-b9e0-dc931aec6bd9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -56,6 +62,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Correo'])[1]/following::span[2]</value>
+      <webElementGuid>2fa94b1a-630c-49a0-b2fb-fd85463d3f31</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,6 +70,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Nombre'])[1]/following::span[3]</value>
+      <webElementGuid>cd20a557-d168-4a64-9c1b-a8acf23755c6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -70,6 +78,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='guisell.diaz@unionsoluciones.com.co'])[1]/preceding::span[3]</value>
+      <webElementGuid>f8747a6e-6e6f-4ed1-8389-99120c534445</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +86,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='guisell.diaz@unionsoluciones.com.co'])[2]/preceding::span[8]</value>
+      <webElementGuid>8dad3b8f-5c57-4fd7-ae41-485bcdd9727f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -84,6 +94,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/div/table/tbody/tr/td[2]/span</value>
+      <webElementGuid>2cdf5c1a-8128-462e-a1f7-d3b1098b8ffb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,5 +102,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//span[(text() = '20139    - Abogado' or . = '20139    - Abogado')]</value>
+      <webElementGuid>7385e3b0-d048-4a8f-8bbc-1bad50f1e74c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

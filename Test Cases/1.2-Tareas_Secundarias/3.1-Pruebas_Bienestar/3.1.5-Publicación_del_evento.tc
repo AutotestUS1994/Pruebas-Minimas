@@ -4,5 +4,6 @@
    <name>3.1.5-Publicación_del_evento</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>69a6860f-86da-47f2-aff5-bab36e606bbc</testCaseGuid>
 </TestCaseEntity>

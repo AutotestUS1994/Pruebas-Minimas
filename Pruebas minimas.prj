@@ -4,7 +4,10 @@
    <name>Pruebas minimas</name>
    <tag></tag>
    <UUID>d109125c-2c45-43c8-94c5-5a00fceb1e1c</UUID>
+   <freeLicense>true</freeLicense>
    <migratedVersion>5.9.0</migratedVersion>
+   <modifiedEdition>ENTERPRISE</modifiedEdition>
+   <modifiedVersion>10.4.3</modifiedVersion>
    <pageLoadTimeout>0</pageLoadTimeout>
    <projectFileLocation>C:\Users\Sonar\Documents\GitHub\Pruebas-Minimas\Pruebas minimas.prj</projectFileLocation>
    <sourceContent>

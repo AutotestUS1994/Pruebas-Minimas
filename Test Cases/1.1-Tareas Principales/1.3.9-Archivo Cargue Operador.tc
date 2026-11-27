@@ -4,5 +4,6 @@
    <name>1.3.9-Archivo Cargue Operador</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>e189e7e0-6c9e-4ada-9ded-685f3a8df0b4</testCaseGuid>
 </TestCaseEntity>

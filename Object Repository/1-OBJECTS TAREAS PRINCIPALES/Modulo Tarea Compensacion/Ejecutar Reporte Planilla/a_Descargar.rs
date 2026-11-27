@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//div[2]/a</value>
+         <value>//*/text()[normalize-space(.)='Descargar']/parent::*</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -22,6 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
+      <webElementGuid>b0f28b49-2126-4054-aabe-af3e43d95905</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,6 +30,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/saraweb/descargaArchivosSeguro?A=c74c6dc70c52c53c5fc30c39c34c66c37c61c65c33c33c65c63c61c34c36c36c65c62c33c66c33c38c65c34c64c61c65c33c36c36c30c38c37&amp;E=PNP+-+PAGO+DE+NOMINA.html</value>
+      <webElementGuid>ab112268-8061-4709-91cd-b9d789e8aca0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -36,6 +38,7 @@
       <name>target</name>
       <type>Main</type>
       <value>_black</value>
+      <webElementGuid>b6b90b92-27c9-4e53-abf7-c12f1dd647a8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -43,6 +46,7 @@
       <name>class</name>
       <type>Main</type>
       <value>us-boton btn-descargar</value>
+      <webElementGuid>2df1f433-1f44-459a-8682-fa8faca6a496</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -50,6 +54,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Descargar</value>
+      <webElementGuid>68c0e6db-a7b3-4d96-8e4a-4c0e89332956</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -57,6 +62,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;popupManejoReporte_form:j_idt173_content&quot;)/div[@class=&quot;popupBody&quot;]/div[2]/a[@class=&quot;us-boton btn-descargar&quot;]</value>
+      <webElementGuid>f6f507b5-c57f-4ebc-aedf-85548a510ec7</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -64,6 +70,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='popupManejoReporte_form:j_idt173_content']/div[2]/div[2]/a</value>
+      <webElementGuid>9e3de387-f1d3-4b75-85e6-81e924e3da56</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,6 +78,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'Descargar')]</value>
+      <webElementGuid>f56f15f8-61c6-4365-90ed-8d0d9692c98d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -78,6 +86,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Reporte'])[1]/following::a[1]</value>
+      <webElementGuid>1a7ff34d-1abc-4dd3-b2d0-baa5a223184a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,6 +94,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Periodo Nomina'])[1]/following::a[4]</value>
+      <webElementGuid>e9dad955-6930-4b76-836a-9e54aefb16b3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -92,6 +102,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Capture object:'])[1]/preceding::a[1]</value>
+      <webElementGuid>cdfb3a4b-9793-40e0-b0d8-991d1983ba03</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -99,6 +110,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Alt'])[1]/preceding::a[1]</value>
+      <webElementGuid>e961325c-b882-4a35-a933-03b7c8f9b660</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -106,6 +118,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Descargar']/parent::*</value>
+      <webElementGuid>e2587a67-8722-4140-bf1b-9eb881ffbd7f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -113,6 +126,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>//a[contains(@href, '/saraweb/descargaArchivosSeguro?A=c74c6dc70c52c53c5fc30c39c34c66c37c61c65c33c33c65c63c61c34c36c36c65c62c33c66c33c38c65c34c64c61c65c33c36c36c30c38c37&amp;E=PNP+-+PAGO+DE+NOMINA.html')]</value>
+      <webElementGuid>d8d47bee-af9b-4675-aa49-f79f6b936df9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -120,5 +134,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/a</value>
+      <webElementGuid>15a74f0e-e642-4b86-8b45-a34d61d69336</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

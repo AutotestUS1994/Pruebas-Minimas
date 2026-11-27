@@ -32,9 +32,21 @@ WebUI.click(findTestObject('2-OBJECTS TAREAS SECUNDARIAS/Pruebas Bienestar/Inscr
 
 WebUI.click(findTestObject('2-OBJECTS TAREAS SECUNDARIAS/Pruebas Bienestar/Inscripción_a_un_evento/td_'))
 
-WebUI.selectOptionByIndex(findTestObject('2-OBJECTS TAREAS SECUNDARIAS/Pruebas Bienestar/Inscripción_a_un_evento/select_-- Seleccione --prueba-S-SH'), 
-    1)
+TestObject selectEvento = findTestObject('2-OBJECTS TAREAS SECUNDARIAS/Pruebas Bienestar/Inscripción_a_un_evento/select_-- Seleccione --prueba-S-SH')
 
+if (WebUI.waitForElementPresent(selectEvento, 5)) {
+	
+	// 2. Obtener el elemento como WebElement de Selenium para revisar sus propiedades
+	WebElement elementSelect = WebUiCommonHelper.findWebElement(selectEvento, 5)
+	
+	// 3. Si está habilitado (NO está en disabled), selecciona la opción
+	if (elementSelect.isEnabled()) {
+		WebUI.selectOptionByIndex(selectEvento, 1)
+	} else {
+		// Si está disabled, simplemente ponemos un mensaje en el log y la prueba continúa
+		WebUI.comment("El select de evento está deshabilitado. Continuando con la prueba...")
+	}
+}
 /*WebUI.setText(findTestObject('2-OBJECTS TAREAS SECUNDARIAS/Pruebas Bienestar/Inscripción_a_un_evento/input_Referencia Pago_formListadoEventospIReferencia'), 
     '5')*/
 

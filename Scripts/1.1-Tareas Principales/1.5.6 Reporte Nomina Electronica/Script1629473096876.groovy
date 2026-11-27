@@ -14,9 +14,7 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
-import com.thoughtworks.selenium.webdriven.commands.GetText as GetText
 import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
-import javax.xml.bind.annotation.XmlElementDecl.GLOBAL as GLOBAL
 import com.kms.katalon.core.annotation.Keyword as Keyword
 import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
 import com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword as WebUIAbstractKeyword
@@ -112,9 +110,9 @@ if (WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/M
     WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Reporte Nomina Electronica/Page_SARA/a_Descargar'))
 }
 
-String RutaA = Systema()
+String RutaA = System.getProperty('os.name')
 
-if (RutaA == 'Windows 10') {
+if (RutaA.toLowerCase().contains('windows')) {
     def rutaW = System.getProperty('user.home') + '/Downloads/'
 
     rutaW = rutaW.replace('/', '\\')
@@ -142,9 +140,6 @@ String Archivo = 'Reporte_Nomina_Electrónica.xlsx'
 
 Assert.assertTrue(archivoDescargado(rutaA, Archivo)) //  WebUI.delay(1)
 
-def Systema() {
-    String RutaA = System.getProperty('os.name')
-}
 
 boolean archivoDescargado(String rutaA, String Archivo) {
     WebUI.delay(2)

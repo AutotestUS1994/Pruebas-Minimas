@@ -7,14 +7,14 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//a[contains(text(),'Terminación Del Contrato')]</value>
+         <value>//a[contains(text(),'Terminación Contrato ')]</value>
       </entry>
       <entry>
          <key>CSS</key>
-         <value></value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -22,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>44f599fc-038a-462a-b0ea-5e1e3c326640</webElementGuid>
+      <webElementGuid>2fba4c78-f163-4a8f-b2f4-dadc8ccc8aee</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -30,7 +30,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_parametroformato:j_idt63:j_idt65:j_idt86</value>
-      <webElementGuid>05e0b741-cbfd-4d58-82ad-94d4fe67d65d</webElementGuid>
+      <webElementGuid>44f0aa79-24be-4262-a432-b3bb44abd0a8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -38,7 +38,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
-      <webElementGuid>68d151ba-fbf1-4cfb-8a7b-36acd110568b</webElementGuid>
+      <webElementGuid>9ef10295-33cc-4495-83e1-315a89a1439a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -46,7 +46,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-commandlink ui-widget</value>
-      <webElementGuid>5a53e415-2d48-4b3f-a3de-f809e32ef4a5</webElementGuid>
+      <webElementGuid>da5294e1-58bb-43b6-b3a1-e1697418ff64</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -54,7 +54,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:&quot;form_parametroformato:j_idt63:j_idt65:j_idt86&quot;,f:&quot;form_parametroformato&quot;,u:&quot;areaAplicacion&quot;,onco:function(xhr,status,args,data){;}});return false;</value>
-      <webElementGuid>bc2657bd-c63a-49e0-95af-c0d4066f07fe</webElementGuid>
+      <webElementGuid>4b5bb2ed-b7f6-4d9e-9860-346404544c91</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -62,7 +62,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Terminación Del Contrato </value>
-      <webElementGuid>c43f3ee3-c881-42c3-bcd4-02145eb5f994</webElementGuid>
+      <webElementGuid>0034e4fe-41bc-4c96-b8f9-6800e5ebeeb3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -70,7 +70,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_parametroformato:j_idt63:j_idt65:j_idt86&quot;)</value>
-      <webElementGuid>207d3667-7d70-4abe-b27c-445d38b5f38a</webElementGuid>
+      <webElementGuid>36c2e528-86dd-45fb-af4b-d7b82f737aed</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -78,7 +78,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@id='form_parametroformato:j_idt63:j_idt65:j_idt86']</value>
-      <webElementGuid>d67f546a-40c5-42ce-82a8-dfc2c774f9e6</webElementGuid>
+      <webElementGuid>92ea70ad-3cc5-4f9b-8d5a-7574fe2e74ff</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -86,7 +86,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='form_parametroformato:j_idt63:j_idt65:j_idt66']/table[4]/tbody/tr/td/a</value>
-      <webElementGuid>ad16a858-0557-4950-9d9d-e26fec78f65e</webElementGuid>
+      <webElementGuid>e650e5a0-5890-41c4-b771-8d521a1601e5</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -94,7 +94,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'Terminación Del Contrato')]</value>
-      <webElementGuid>7abcb863-ba67-4741-82a1-4553270aa4e1</webElementGuid>
+      <webElementGuid>8253e004-82ab-41ce-92f3-3af17d8d02f9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -102,7 +102,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Acto Formato'])[1]/following::a[4]</value>
-      <webElementGuid>5badb643-2b43-48a9-9702-8fbd4b772d6d</webElementGuid>
+      <webElementGuid>6bd66681-ffbc-4888-9fb4-ac487520854c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -110,7 +110,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Parametros de Formularios'])[1]/following::a[8]</value>
-      <webElementGuid>4a6460c1-5171-463f-a7ca-483843ecea62</webElementGuid>
+      <webElementGuid>f69b9183-2b68-4667-bdd7-d4cee5fe0f6a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -118,7 +118,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Búsqueda'])[1]/preceding::a[3]</value>
-      <webElementGuid>fd61f48b-dd4f-4190-a467-9d2ba2125140</webElementGuid>
+      <webElementGuid>0d1a941d-5228-450e-81e3-ec311173fe4b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -126,7 +126,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Formato'])[1]/preceding::a[4]</value>
-      <webElementGuid>3884a251-5b7a-4dbf-9f46-ce327efe1df7</webElementGuid>
+      <webElementGuid>265d68e1-d620-4540-acc3-85115012a665</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -134,7 +134,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Terminación Del Contrato']/parent::*</value>
-      <webElementGuid>3942cf3d-ddb2-48e1-8d0e-73442eb0be2f</webElementGuid>
+      <webElementGuid>c112e4e2-baa4-4c8f-ab1d-49bd4e7e8e5c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -142,7 +142,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>(//a[contains(@href, '#')])[43]</value>
-      <webElementGuid>6a7c4b94-ed48-4ad0-ae41-8a42306f9a1e</webElementGuid>
+      <webElementGuid>91b5651a-4346-4a01-8f6e-13fecd2f04bf</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -150,7 +150,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//table[4]/tbody/tr/td/a</value>
-      <webElementGuid>f3d4f371-1b8f-4ff9-9eac-95e5b8a0effb</webElementGuid>
+      <webElementGuid>ac0b7419-ff53-434c-9292-dd0123da3803</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -158,6 +158,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@id = 'form_parametroformato:j_idt63:j_idt65:j_idt86' and @href = '#' and (text() = 'Terminación Del Contrato ' or . = 'Terminación Del Contrato ')]</value>
-      <webElementGuid>35f6f66d-f2c3-4a1f-8c2d-03066e786947</webElementGuid>
+      <webElementGuid>aa6913c7-0671-453c-8cc1-4c901bbb8043</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

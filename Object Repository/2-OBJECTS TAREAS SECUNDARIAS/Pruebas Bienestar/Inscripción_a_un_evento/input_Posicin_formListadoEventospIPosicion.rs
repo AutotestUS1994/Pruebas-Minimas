@@ -6,15 +6,16 @@
    <elementGuidId>cbf2e73b-ea9a-4570-ab4a-f99640fdbb5c</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/form[1]/div/div[2]/div[2]/table[1]/tbody/tr[6]/td[2]/input
+</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/form[1]/div/div[2]/div[2]/table[1]/tbody/tr[7]/td[2]/input
-</value>
+         <key>CSS</key>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -22,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>4c4e992e-3feb-4868-86d5-040eb2ec5be4</webElementGuid>
+      <webElementGuid>d316d989-26c3-4cc7-94d0-4043bea0cfd9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -30,7 +31,7 @@
       <name>id</name>
       <type>Main</type>
       <value>formListadoEventos:pIPosicion</value>
-      <webElementGuid>f0fa0ac8-b3a0-4e40-bd2d-57d56c4e098f</webElementGuid>
+      <webElementGuid>86d7dd56-0655-4507-86a1-8215f827751f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -38,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>19464a29-e0ab-4c69-91b7-7c1cce197b09</webElementGuid>
+      <webElementGuid>276a9662-d711-4ffd-a9e9-3fd7b32ac5a5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -46,7 +47,7 @@
       <name>name</name>
       <type>Main</type>
       <value>formListadoEventos:pIPosicion</value>
-      <webElementGuid>69666497-5ee8-4265-89a8-5f5d2da5c79e</webElementGuid>
+      <webElementGuid>dfb54b1c-886d-4310-b721-586848db8fff</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -54,7 +55,7 @@
       <name>class</name>
       <type>Main</type>
       <value>valor_campo_estandar</value>
-      <webElementGuid>c0c70c10-4c0d-4139-8376-bb2e733c9b5c</webElementGuid>
+      <webElementGuid>9621f4d3-02c0-407d-82ea-536c13dde247</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -62,7 +63,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>5</value>
-      <webElementGuid>4335d6cc-77d9-4690-9f0f-53bb4d40e557</webElementGuid>
+      <webElementGuid>88f658fc-9974-4cfb-ba76-875aaa6c7f65</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -70,7 +71,7 @@
       <name>onkeypress</name>
       <type>Main</type>
       <value>return entero(event);</value>
-      <webElementGuid>a7b66819-982a-44f4-8d92-d2903aebaf36</webElementGuid>
+      <webElementGuid>ac7ecfec-8ab4-4aa2-946f-65899d4f6792</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -78,7 +79,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;formListadoEventos:pIPosicion&quot;)</value>
-      <webElementGuid>c50e7476-a4ac-4df6-b3ad-95159ac5bfd0</webElementGuid>
+      <webElementGuid>c7c2c1b7-4825-4df7-bf5b-2413240abe3f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -86,7 +87,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='formListadoEventos:pIPosicion']</value>
-      <webElementGuid>8beaafd8-d513-4768-99a8-75f045e95a10</webElementGuid>
+      <webElementGuid>c9eb9275-299a-473d-93fa-d3be3a5b7ff7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -94,7 +95,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='formListadoEventos:j_idt150_content']/div[2]/table/tbody/tr[8]/td[2]/input</value>
-      <webElementGuid>b0e391ee-b185-424d-b3c5-dafabe84c485</webElementGuid>
+      <webElementGuid>c52119f0-d293-41d4-bb76-e3a0b5b11d23</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -102,6 +103,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[8]/td[2]/input</value>
-      <webElementGuid>f9265270-d441-4733-b614-57f22ad63e21</webElementGuid>
+      <webElementGuid>a5515c03-5e4b-4ca2-8973-c94eed0ac9ef</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

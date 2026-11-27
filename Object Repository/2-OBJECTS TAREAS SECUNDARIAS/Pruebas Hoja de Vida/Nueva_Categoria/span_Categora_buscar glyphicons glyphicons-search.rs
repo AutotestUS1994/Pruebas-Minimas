@@ -6,15 +6,17 @@
    <elementGuidId>b20c924b-e36d-4138-89f5-cf62cd8d3238</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//span/input</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>span.buscar.glyphicons.glyphicons-search</value>
       </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>&#xd;
+//input[@id='form_template:j_idt26_input']</value>
+      </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -22,6 +24,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
+      <webElementGuid>4bc2d378-ff25-496d-870a-3a3116a919f6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,6 +32,7 @@
       <name>class</name>
       <type>Main</type>
       <value>buscar glyphicons glyphicons-search</value>
+      <webElementGuid>3c8a4f48-72b2-4dda-9e36-c999d45c44da</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -36,6 +40,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;buscar_header&quot;)/div[@class=&quot;col-12&quot;]/span[@class=&quot;buscar glyphicons glyphicons-search&quot;]</value>
+      <webElementGuid>634a9acf-d466-4101-a789-8f00dc79f2f6</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -43,12 +48,14 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='buscar_header']/div/span[2]</value>
+      <webElementGuid>ba6ac336-ac94-4d9e-a140-7c3ae0e41427</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:position</name>
       <type>Main</type>
-      <value>//span[2]</value>
+      <value>//body/div[1]/div[2]/form/span[1]/div[2]/div/span[1]/input</value>
+      <webElementGuid>40d12a1e-d32d-4df7-ac66-0cb0b49c1d1d</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -6,19 +6,21 @@
    <elementGuidId>76390e41-d1eb-41cc-945c-e601115becb0</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>
-//tr[4]/td/table/tbody/tr/td[2]/a</value>
+         <key>CSS</key>
       </entry>
       <entry>
          <key>BASIC</key>
          <value>//*[@id = 'form_actoIngreso:j_idt1243' and @href = '#' and (text() = 'Continuar' or . = 'Continuar')]</value>
       </entry>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>
+//tr[4]/td/table/tbody/tr/td[2]/a&#xd;
+</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -26,6 +28,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
+      <webElementGuid>10a2fddb-0583-4bf4-b76c-7593727ff06f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -33,6 +36,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_actoIngreso:j_idt1243</value>
+      <webElementGuid>d63b3a09-648c-4b24-8a60-8684a1be8d06</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -40,6 +44,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
+      <webElementGuid>28805319-6a7f-4c99-b981-486c54edd6c5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,6 +52,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-commandlink ui-widget us-boton btn-continuar</value>
+      <webElementGuid>13f741c2-f495-44c6-8618-f1514f828163</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -54,6 +60,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:&quot;form_actoIngreso:j_idt1243&quot;,f:&quot;form_actoIngreso&quot;,u:&quot;areaAplicacion&quot;});return false;</value>
+      <webElementGuid>73556d13-66e8-4461-bc44-26f80520ab70</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,6 +68,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Continuar</value>
+      <webElementGuid>f5059ee0-dd3b-479d-837e-a726aa99e5dc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -68,6 +76,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_actoIngreso:j_idt1243&quot;)</value>
+      <webElementGuid>05d9e705-4b61-49be-a471-07d83d099ed5</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -75,6 +84,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@id='form_actoIngreso:j_idt1243']</value>
+      <webElementGuid>103f9306-15b3-48f2-bba1-5fb191d15b39</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -82,6 +92,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//form[@id='form_actoIngreso']/table/tbody/tr[5]/td/table/tbody/tr/td[2]/a</value>
+      <webElementGuid>5b8a73ea-6622-4414-97aa-3b85f9979fc8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -89,6 +100,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'Continuar')]</value>
+      <webElementGuid>8e8e652e-0f19-4b9e-a96a-376c337220dc</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -96,6 +108,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='No se encontró registros'])[1]/following::a[2]</value>
+      <webElementGuid>c28728e7-b501-4c4e-b523-0f7766fe29f2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,6 +116,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Materias'])[1]/following::a[2]</value>
+      <webElementGuid>05fcc3b9-eadf-4377-ac3c-42cdd79b4bca</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -110,6 +124,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Sucursal Entidad'])[1]/preceding::a[3]</value>
+      <webElementGuid>62fa3a07-9fc0-44f7-b93f-3476aeda3ec2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -117,6 +132,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Entidad Externa'])[2]/preceding::a[3]</value>
+      <webElementGuid>905010d3-fa10-47d4-b86c-587716748b25</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -124,6 +140,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Continuar']/parent::*</value>
+      <webElementGuid>e1ab1cac-f5b2-4185-a8d7-ee63c29c2ec9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -131,6 +148,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>(//a[contains(@href, '#')])[25]</value>
+      <webElementGuid>8b5319cf-d179-47a8-8525-711d33da9f9e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -138,5 +156,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[5]/td/table/tbody/tr/td[2]/a</value>
+      <webElementGuid>ce9d596b-9db7-430b-8bb5-e6e51fd7dadd</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

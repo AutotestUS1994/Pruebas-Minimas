@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//div[2]/ul/li[2]/a</value>
+         <value>//a[contains(text(),'Histórico')]</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -21,6 +21,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
+      <webElementGuid>96b52501-34bc-4707-a575-c4848c9a0e0a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -28,6 +29,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#form_incapacidadesEmpleado:tabsIncapacidades:j_idt3433</value>
+      <webElementGuid>eb950326-7338-49e3-95a1-122c1d6dcaee</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -35,6 +37,7 @@
       <name>tabindex</name>
       <type>Main</type>
       <value>-1</value>
+      <webElementGuid>a83e4f5a-cf65-494d-865e-917492cbf331</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -42,6 +45,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Histórico</value>
+      <webElementGuid>79492cdf-64a9-454f-bacb-b6dd90eca0ba</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,6 +53,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_incapacidadesEmpleado:tabsIncapacidades&quot;)/ul[@class=&quot;ui-tabs-nav ui-helper-reset ui-widget-header ui-corner-all&quot;]/li[@class=&quot;ui-tabs-header ui-state-default ui-corner-top&quot;]/a[1]</value>
+      <webElementGuid>2d3325d4-7566-4c1c-8e6a-5a87461b1303</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -56,6 +61,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='form_incapacidadesEmpleado:tabsIncapacidades']/ul/li[2]/a</value>
+      <webElementGuid>7eeb7dc5-29cf-48d9-8cf3-ac8997eb5c4c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,6 +69,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'Histórico')]</value>
+      <webElementGuid>c81206ad-1def-4e72-981a-1d280fe53b7c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -70,6 +77,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Incapacidad'])[3]/following::a[1]</value>
+      <webElementGuid>43b57daa-115a-40ed-994a-09b7a349ee5d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +85,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Incapacidad'])[2]/following::a[2]</value>
+      <webElementGuid>a2f5d9ad-f7d0-45bc-9186-40f6a552ff8f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -84,6 +93,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Solicitudes'])[1]/preceding::a[1]</value>
+      <webElementGuid>fbef5073-6166-4e67-bd71-00acec448ad2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +101,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Tipo Ausencia'])[1]/preceding::a[2]</value>
+      <webElementGuid>ae1e4cbd-2039-433a-9530-0a494d851cbe</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -98,6 +109,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Histórico']/parent::*</value>
+      <webElementGuid>35b4c46e-557c-429b-8a53-66eb0b7df3b7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -105,6 +117,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>//a[contains(@href, '#form_incapacidadesEmpleado:tabsIncapacidades:j_idt3433')]</value>
+      <webElementGuid>8b9ca7fe-6680-4b81-8c74-66fd103abe0c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -112,5 +125,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/ul/li[2]/a</value>
+      <webElementGuid>6103c586-3dec-4e3c-a5a7-ddc1395115cf</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

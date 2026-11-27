@@ -6,14 +6,16 @@
    <elementGuidId>8849392b-16c7-411c-a39b-ca488af8f9c5</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/form[1]/div/div[2]/table/tbody/tr/td[1]/table[2]/tbody/tr/td[1]/table/tbody/tr[1]/td/label&#xd;
+</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//table[3]/tbody/tr/td/table/tbody/tr/td/label</value>
+         <key>CSS</key>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,6 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>label</value>
+      <webElementGuid>0451f1d3-acfd-47f9-b6c6-a118ba82e431</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -28,6 +31,7 @@
       <name>for</name>
       <type>Main</type>
       <value>filtroInterno:busqueda:0</value>
+      <webElementGuid>be8b8dbd-0683-41ad-9ab2-4adb6126f7af</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,6 +39,7 @@
       <name>text</name>
       <type>Main</type>
       <value> Las hojas de vida que cumplan con el perfil de una cargo</value>
+      <webElementGuid>d718546a-fbe4-4e73-a53f-cc5de6ca54c9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +47,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;filtroInterno:busqueda&quot;)/tbody[1]/tr[1]/td[1]/label[1]</value>
+      <webElementGuid>e2baa57a-d8d3-4df9-bc66-d4a0548768f0</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -49,6 +55,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//table[@id='filtroInterno:busqueda']/tbody/tr/td/label</value>
+      <webElementGuid>38534f6a-bdab-4f24-9801-77b6151ba961</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -56,6 +63,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Deseo Buscar'])[1]/following::label[1]</value>
+      <webElementGuid>f2ad1de5-8d6d-4d66-bba9-ba72e2eca91a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,6 +71,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='todas las anteriores'])[1]/following::label[1]</value>
+      <webElementGuid>c0223c7b-9e29-44d2-bb68-48b8fd6a00fc</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -70,6 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Las hojas de vida para un requerimiento de personal'])[1]/preceding::label[1]</value>
+      <webElementGuid>72a33872-0c37-427d-b897-ab1ea50dc26e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Deseo establecer mis criterios de busqueda'])[1]/preceding::label[2]</value>
+      <webElementGuid>575016cb-a8d9-4bd6-ae48-678656762da8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -84,6 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Las hojas de vida que cumplan con el perfil de una cargo']/parent::*</value>
+      <webElementGuid>70a2c3a2-6cac-449e-8d70-abd60a09918f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +103,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//table[3]/tbody/tr/td/table/tbody/tr/td/label</value>
+      <webElementGuid>fc51ca93-c848-4448-a1de-8629b3a2e36a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -98,5 +111,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//label[(text() = ' Las hojas de vida que cumplan con el perfil de una cargo' or . = ' Las hojas de vida que cumplan con el perfil de una cargo')]</value>
+      <webElementGuid>097a0ca2-c4af-4a98-84a8-737298affd7c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

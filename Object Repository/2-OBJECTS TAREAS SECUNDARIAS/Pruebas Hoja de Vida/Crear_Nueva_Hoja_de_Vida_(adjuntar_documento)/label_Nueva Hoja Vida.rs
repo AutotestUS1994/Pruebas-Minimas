@@ -14,6 +14,7 @@
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,6 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>label</value>
+      <webElementGuid>5a26c9eb-0847-42fe-aefd-34b233443cea</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -28,6 +30,7 @@
       <name>for</name>
       <type>Main</type>
       <value>drop-1</value>
+      <webElementGuid>d7155f19-613f-45ab-b1f8-f629e7533f7a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -35,6 +38,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Nueva Hoja Vida</value>
+      <webElementGuid>d529b59d-3fad-4d46-a170-f0d1dac60a4e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +46,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;j_idt39:main&quot;)/ul[@class=&quot;us-main-menu&quot;]/li[@class=&quot;principales&quot;]/label[1]</value>
+      <webElementGuid>6e02d254-8372-4d57-87a0-215fbfe6e4ca</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -49,6 +54,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//nav[@id='j_idt39:main']/ul/li[3]/label</value>
+      <webElementGuid>acf2aba3-bcab-49cb-9504-ae28393bd44b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -56,6 +62,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Parametros de Formularios'])[1]/following::label[1]</value>
+      <webElementGuid>a4d85abc-7cdc-4b68-9f84-63e5af942285</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,6 +70,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Parametros Generales'])[1]/following::label[2]</value>
+      <webElementGuid>0075367d-69fb-4d66-be06-2b4c82679103</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -70,6 +78,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='bienvenido a'])[1]/preceding::label[1]</value>
+      <webElementGuid>7e832c14-b7c5-4968-99df-55a1e1fdee31</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +86,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Hoja de Vida'])[2]/preceding::label[1]</value>
+      <webElementGuid>05e19d77-f332-4c1f-a1bd-c92a7f5356bf</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -84,6 +94,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Nueva Hoja Vida']/parent::*</value>
+      <webElementGuid>6025fa83-e5bb-48ee-96be-ba2c4487ba7c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,5 +102,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//li[3]/label</value>
+      <webElementGuid>602a58a5-5b56-4aa8-b1bd-9920c2e1ee3d</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

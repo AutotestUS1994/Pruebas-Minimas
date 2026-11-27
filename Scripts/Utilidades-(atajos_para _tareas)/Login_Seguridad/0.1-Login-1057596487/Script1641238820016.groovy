@@ -1,6 +1,6 @@
 import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
-import com.sun.xml.internal.ws.api.pipe.NextAction as NextAction
+//import com.sun.xml.internal.ws.api.pipe.NextAction as NextAction
 import org.openqa.selenium.By as By
 import org.openqa.selenium.WebDriver as WebDriver
 import org.openqa.selenium.chrome.ChromeDriver as ChromeDriver
@@ -44,18 +44,16 @@ catch (Exception ex) {
     println('No se pudo conectar a la URL' + i)
 } 
 
-boolean flag = connection.connected
+//boolean flag = connection.connected
+int responseCode = connection.getResponseCode()
+println('Código de respuesta: ' + responseCode)
 
-println('Valor_ori: ' + flag)
 
-if (flag) {
-    WebUI.navigateToUrl(i)
-
-    a( //    break
-        //} else {
-        //    println('No conecta a: ' + i)
-        //aqui coloca el wait y el clic a l modulo Actos
-        ) //TODO: revisar y quitar esto
+if (responseCode == 200) {
+	WebUI.navigateToUrl(i)
+	
+	// 3. CORRECCIÓN: Tenías un error de sintaxis aquí. El llamado correcto es a()
+	a()
 }
 
 def a() {

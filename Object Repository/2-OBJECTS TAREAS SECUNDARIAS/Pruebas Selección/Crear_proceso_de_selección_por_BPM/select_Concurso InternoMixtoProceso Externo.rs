@@ -6,14 +6,16 @@
    <elementGuidId>a1461d1f-741b-41ad-9111-5f01ce765ca5</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>&#xd;
+//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td[2]/table/tbody/tr/td/form/span/table[2]/tbody/tr[7]/td[2]/select</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//tr[4]/td[2]/select</value>
+         <key>CSS</key>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,6 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
+      <webElementGuid>0616148c-da62-4b3b-8ed6-44b94a27f5ea</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -28,6 +31,7 @@
       <name>id</name>
       <type>Main</type>
       <value>seleccion_proceso:concurso</value>
+      <webElementGuid>e7a2f1d0-671f-48f2-a874-460b2eb486b0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,6 +39,7 @@
       <name>name</name>
       <type>Main</type>
       <value>seleccion_proceso:concurso</value>
+      <webElementGuid>02c29c70-dd38-4b17-a88e-e6fb235ce0c2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +47,7 @@
       <name>class</name>
       <type>Main</type>
       <value>caja_texto</value>
+      <webElementGuid>b9d4b375-a1d8-432b-8b06-2ffa7a25bff5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,6 +55,7 @@
       <name>size</name>
       <type>Main</type>
       <value>1</value>
+      <webElementGuid>d8ee8624-8446-407a-b72f-885ee58bbdf7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -59,6 +66,7 @@
 	Mixto
 	Proceso Externo
 </value>
+      <webElementGuid>d8b7b9a7-73e6-41e5-a26f-234b9f61b019</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -66,6 +74,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;seleccion_proceso:concurso&quot;)</value>
+      <webElementGuid>ce5dd57a-6549-4c26-9d02-1ac822c5ce9f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -73,6 +82,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//select[@id='seleccion_proceso:concurso']</value>
+      <webElementGuid>bdf81126-c446-49b4-bc76-f3276aacadcc</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -80,6 +90,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//form[@id='seleccion_proceso']/span/table[2]/tbody/tr[4]/td[2]/select</value>
+      <webElementGuid>19e1925a-5e62-465e-b396-53b1a5cfbdd6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +98,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='ORIGEN *'])[1]/following::select[1]</value>
+      <webElementGuid>cce06b79-9260-4ef7-a293-dc8a0dc66c4f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -94,6 +106,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='. *'])[1]/following::select[1]</value>
+      <webElementGuid>ac3f4219-5447-487b-bc6b-a94da973ccbf</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,6 +114,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='TEST *'])[1]/preceding::select[1]</value>
+      <webElementGuid>074e61cd-1d8a-4307-9b5f-a39ad428b3f0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -108,6 +122,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Enviar Invitación'])[1]/preceding::select[1]</value>
+      <webElementGuid>ff376ac6-9596-4946-b342-2e43820b50b7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -115,6 +130,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[4]/td[2]/select</value>
+      <webElementGuid>83ac8e4b-7e32-4ef8-8f8b-9c45fa981255</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -128,5 +144,6 @@
 	Mixto
 	Proceso Externo
 ')]</value>
+      <webElementGuid>7686426a-2378-43b1-bba9-647cb0bf02f4</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

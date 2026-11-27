@@ -6,15 +6,17 @@
    <elementGuidId>e4c36ebe-a491-4075-9a0f-462287428316</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//*/text()[normalize-space(.)='Mensaje']/parent::*</value>
+         <key>CSS</key>
       </entry>
       <entry>
-         <key>CSS</key>
-         <value></value>
+         <key>XPATH</key>
+         <value>//*/text()[normalize-space(.)='Mensaje']/parent::*&#xd;
+&#xd;
+</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -22,7 +24,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>label</value>
-      <webElementGuid>ca12b711-766d-4be3-995e-ea9c76fa0fb9</webElementGuid>
+      <webElementGuid>fb243974-ec61-49b8-954f-267b05472b3b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -30,7 +32,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Mensaje</value>
-      <webElementGuid>b9460e43-f5c4-429f-85a6-77effc4ae135</webElementGuid>
+      <webElementGuid>61733eff-8e2d-411b-afac-d0d544ec7290</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -38,7 +40,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;popupErrorDialog:dialog_popupFoto_content&quot;)/div[@class=&quot;us-head-popup us-popup-img&quot;]/label[1]</value>
-      <webElementGuid>043f0326-9d5d-4a08-a41d-31c2633e5100</webElementGuid>
+      <webElementGuid>f00f999c-dd13-421f-97a6-850b81e34567</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -46,7 +48,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='popupErrorDialog:dialog_popupFoto_content']/div/label</value>
-      <webElementGuid>7a50b456-2d83-42c5-acf2-aa81112d9640</webElementGuid>
+      <webElementGuid>62733a31-5b3f-4b23-b225-7b075d7190ba</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -54,7 +56,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Multiples'])[1]/following::label[1]</value>
-      <webElementGuid>343e2060-4355-4221-8dca-440ea1912fd5</webElementGuid>
+      <webElementGuid>cd7754b7-8615-4f81-8255-ce85c9ef578c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -62,7 +64,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Correo'])[1]/following::label[1]</value>
-      <webElementGuid>506e2d1d-e201-47c3-bd15-71064fffd1f3</webElementGuid>
+      <webElementGuid>416cfe23-85f7-4a9a-b9f3-3cd76ee9dccd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -70,7 +72,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='UNI-NODEFINIDO'])[1]/preceding::label[1]</value>
-      <webElementGuid>bbbf6941-d192-4436-8955-f9157d614608</webElementGuid>
+      <webElementGuid>fc34d24f-11df-40c2-8824-3443a9a2e0dd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -78,7 +80,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='java.io.IOException'])[1]/preceding::label[1]</value>
-      <webElementGuid>330b48d1-beb4-43a5-84ce-985a0ed5b77b</webElementGuid>
+      <webElementGuid>c2eb7033-c04d-41b0-949d-de60da2177fa</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -86,7 +88,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Mensaje']/parent::*</value>
-      <webElementGuid>4a3ca795-44ab-4e7b-9cd3-b8be1cf50ccd</webElementGuid>
+      <webElementGuid>7b31c2dc-fc72-4b64-a865-e5fce1860cf9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -94,7 +96,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//form[10]/div/div[2]/div/label</value>
-      <webElementGuid>d06cdabb-f641-4186-b333-410ae3423253</webElementGuid>
+      <webElementGuid>302476c3-fc38-4c3a-a1e3-9fa99af00a2c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -102,6 +104,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//label[(text() = 'Mensaje' or . = 'Mensaje')]</value>
-      <webElementGuid>c32ad267-d43c-424e-a0b2-bb3032909579</webElementGuid>
+      <webElementGuid>4651d08d-c560-4498-8ea5-65bb25b2db51</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

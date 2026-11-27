@@ -12,10 +12,12 @@
       <entry>
          <key>XPATH</key>
          <value>
-//*[@id=&quot;growl_container&quot;]/div/div/div[2]/p</value>
+//*[@id=&quot;growl_container&quot;]/div/div/div[2]/p&#xd;
+</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -23,7 +25,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>edced97d-360e-4208-8273-c1199501236e</webElementGuid>
+      <webElementGuid>2d23f219-87e0-4093-8921-1c4bfd337e34</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +33,7 @@
       <name>id</name>
       <type>Main</type>
       <value>growls-default</value>
-      <webElementGuid>59c694aa-b6bc-4bad-9b72-8cf676eefa03</webElementGuid>
+      <webElementGuid>2ee457a2-6df5-4430-ba3d-e0b49685522f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -39,7 +41,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//span[@id='popupBusqueda_form:tablaBusqueda:0:_t398']</value>
-      <webElementGuid>68a16c31-e30c-4dc1-a730-c9d674828895</webElementGuid>
+      <webElementGuid>7bb1812f-a5bd-4629-b3c6-dde4d52e6d10</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -47,7 +49,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//tr[@id='popupBusqueda_form:tablaBusqueda_row_0']/td[2]/span</value>
-      <webElementGuid>f006dff4-61c3-4c45-a063-c73e6010acd0</webElementGuid>
+      <webElementGuid>7169066b-4ca0-4c00-941c-eb2abc11c5b6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -55,7 +57,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Empresa 1'])[1]/following::span[1]</value>
-      <webElementGuid>5af5edbf-0f55-482b-9ca7-dbed0d540f96</webElementGuid>
+      <webElementGuid>6a3c7bf9-470b-42ce-8113-779333e7d932</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +65,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Nombre del Rol'])[1]/following::span[2]</value>
-      <webElementGuid>9a3fc98c-765e-4fbb-9197-4132be47a3ee</webElementGuid>
+      <webElementGuid>deb9a9b6-fd53-4803-9b38-850253feb8cb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +73,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='ADMINISTRADOR'])[1]/preceding::span[1]</value>
-      <webElementGuid>d9ddec84-313d-42c3-81e6-a4024ac94df9</webElementGuid>
+      <webElementGuid>99381698-d875-4689-8660-c55786b96d17</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +81,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Empresa 1'])[2]/preceding::span[2]</value>
-      <webElementGuid>dbfdddfc-2031-4306-80cd-808866687049</webElementGuid>
+      <webElementGuid>b30ea335-f27a-49f7-8b7f-b50839113907</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +89,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div/div/div/table/tbody/tr/td[2]/span</value>
-      <webElementGuid>85d08662-c0d3-41ff-96ae-77e0f6cc7ea8</webElementGuid>
+      <webElementGuid>010b8ba2-6062-4676-bbea-db81796f8f54</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

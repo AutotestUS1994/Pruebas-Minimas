@@ -7,7 +7,8 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>(//a[contains(text(),'Regresar')])[2]</value>
+         <value>(//a[contains(text(),'Regresar')])[2]
+</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -21,6 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
+      <webElementGuid>78521e7e-a21a-485f-be8e-2f4612f5d8fe</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -28,6 +30,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_vacacionesEmpleado:tabsVacaciones:j_idt2433</value>
+      <webElementGuid>cc55437a-c8a3-45e7-a12c-3f475eab5272</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -35,6 +38,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
+      <webElementGuid>9701bb83-96b3-4a6b-9539-01424e545589</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +46,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-commandlink ui-widget us-boton btn-regresar</value>
+      <webElementGuid>6190af21-f45b-4fee-a6cd-dfdcca76bf48</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,6 +54,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:&quot;form_vacacionesEmpleado:tabsVacaciones:j_idt2433&quot;,f:&quot;form_vacacionesEmpleado&quot;,u:&quot;areaAplicacion&quot;});return false;</value>
+      <webElementGuid>9130e1f2-e403-47e6-9a41-15dbf7bbdbce</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -56,6 +62,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Regresar</value>
+      <webElementGuid>13788ab3-4568-45e9-afc3-7575a5671ee9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,6 +70,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_vacacionesEmpleado:tabsVacaciones:j_idt2433&quot;)</value>
+      <webElementGuid>da566aed-5575-4d28-82d0-6439351520eb</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -70,6 +78,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@id='form_vacacionesEmpleado:tabsVacaciones:j_idt2433']</value>
+      <webElementGuid>eb6359ee-b096-457f-964a-12f51aa8078e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +86,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='form_vacacionesEmpleado:tabsVacaciones:j_idt2080']/div/table/tbody/tr[8]/td/table/tbody/tr/td[4]/a</value>
+      <webElementGuid>e21ba3e4-7542-46cc-85d3-9c4c69b8b539</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -84,6 +94,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>(//a[contains(text(),'Regresar')])[2]</value>
+      <webElementGuid>f4f9b2a4-68ab-46b9-918b-a46a81195307</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +102,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Seguimiento'])[1]/following::a[4]</value>
+      <webElementGuid>54935f0e-a493-452c-bf00-4dd61a0ba809</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -98,6 +110,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Observación'])[1]/following::a[4]</value>
+      <webElementGuid>ed6a6e8a-f50b-44cc-81dc-293343a529eb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -105,6 +118,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Recuperar Incapacidad'])[1]/preceding::a[2]</value>
+      <webElementGuid>6fc71cd2-0eb7-4048-8689-d64ae68467b1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -112,6 +126,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Nombre'])[1]/preceding::a[2]</value>
+      <webElementGuid>bcc957d6-dfa8-4fb2-9882-f865120332c8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,6 +134,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>(//a[contains(@href, '#')])[53]</value>
+      <webElementGuid>6abca206-d5c0-47b2-97fc-c32e28231087</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -126,5 +142,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td[4]/a</value>
+      <webElementGuid>4d3a7921-9f67-4a5a-bbfd-8a4cca270654</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

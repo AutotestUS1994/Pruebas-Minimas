@@ -1,6 +1,6 @@
 import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
-import com.sun.xml.internal.ws.api.pipe.NextAction as NextAction
+//import com.sun.xml.internal.ws.api.pipe.NextAction as NextAction
 import org.openqa.selenium.By as By
 import org.openqa.selenium.WebDriver as WebDriver
 import org.openqa.selenium.chrome.ChromeDriver as ChromeDriver
@@ -35,30 +35,30 @@ HttpURLConnection connection = ((url.openConnection()) as HttpURLConnection)
 
 connection.setRequestMethod('GET')
 
-connection.setReadTimeout(2 * 1000)
+connection.setReadTimeout(5000)
+
+int responseCode = -1
 
 try {
     connection.connect()
+	responseCode = connection.getResponseCode()
 }
 catch (Exception ex) {
     println('No se pudo conectar a la URL' + i)
 } 
 
-boolean flag = connection.connected
+println('Código de respuesta: ' + responseCode)
 
-println('Valor_ori: ' + flag)
-
-if (flag) {
+if (responseCode == 200) {
     WebUI.navigateToUrl(i)
-
-    a( //    break
-        //} else {
-        //    println('No conecta a: ' + i)
-        //aqui coloca el wait y el clic a l modulo Actos
-        ) //TODO: revisar y quitar esto
+    login() 
+} else {
+    println('No se puede navegar, el servidor respondió con error o no está disponible.')
 }
 
-def a() {
+
+
+def login() {
     WebUI.setText(findTestObject('3-OBJECTS UTILIDADES/Login/input_USUARIO_loginusuario'), GlobalVariable.G_Usuario)
 
     WebUI.setEncryptedText(findTestObject('3-OBJECTS UTILIDADES/Login/input_CLAVE_loginpassword'), 'SlAwMcyRKqrwbnzhAs8HhdIg46CWr/2Q')

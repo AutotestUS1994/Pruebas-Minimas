@@ -6,14 +6,16 @@
    <elementGuidId>d51decbd-8c5d-4437-b5b0-b9fd346b6ea6</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td/table/tbody/tr/td[2]/table/tbody/tr/td/form/div/table[3]/tbody/tr[1]/td[2]/table/tbody/tr/td[4]/select</value>
+         <key>CSS</key>
       </entry>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>&#xd;
+//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td[2]/table/tbody/tr/td/form/div/table[3]/tbody/tr[1]/td[2]/table/tbody/tr/td[4]/select</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
-      <webElementGuid>d52790e3-796d-4eab-a74f-aa39a586ed10</webElementGuid>
+      <webElementGuid>a5f759b1-7eab-4d95-9e6a-8431c2f3d69a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,7 +31,7 @@
       <name>id</name>
       <type>Main</type>
       <value>jornada_form:tipo</value>
-      <webElementGuid>4f5818c7-a972-43ea-b510-f85a0d8786be</webElementGuid>
+      <webElementGuid>bbd1bab5-5c1b-40b8-a14a-07a4f5ebf26d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +39,7 @@
       <name>name</name>
       <type>Main</type>
       <value>jornada_form:tipo</value>
-      <webElementGuid>29c0fcf2-22cd-4d29-a0e7-d1f364834eb6</webElementGuid>
+      <webElementGuid>dc0cbdcb-41ff-4a07-8b6b-5b4427072c24</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +47,7 @@
       <name>class</name>
       <type>Main</type>
       <value>valor_campo_estandar</value>
-      <webElementGuid>46e802a8-ac1f-463b-b363-6b5d753b8c9b</webElementGuid>
+      <webElementGuid>1510f651-9720-4219-9575-4a22f63267c4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +55,7 @@
       <name>size</name>
       <type>Main</type>
       <value>1</value>
-      <webElementGuid>6715eae7-c736-4c9d-913d-00deecbad757</webElementGuid>
+      <webElementGuid>d8b4bea3-054d-49fb-ac64-7253aee4d8cb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +63,7 @@
       <name>onchange</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:this,e:&quot;valueChange&quot;,f:&quot;jornada_form&quot;,p:&quot;jornada_form:tipo&quot;,u:&quot;jornada_form:idPanelJornada&quot;});</value>
-      <webElementGuid>14bb361e-9814-475f-8921-d00d642768f6</webElementGuid>
+      <webElementGuid>49e78e55-3dcb-48a9-95a1-cd8b6fe1d9f8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +73,7 @@
       <value>	Seleccionar
 	Diaria
 </value>
-      <webElementGuid>6778f371-d1d8-4daa-81f3-7fb96a740ed0</webElementGuid>
+      <webElementGuid>107e976f-6531-4d81-98fb-e81c23806986</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -79,7 +81,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;jornada_form:tipo&quot;)</value>
-      <webElementGuid>a87c5d47-c59b-4528-b0e7-4bbee1f3ded7</webElementGuid>
+      <webElementGuid>32cbfde0-7d60-47a4-ac1e-6874f693dd44</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +89,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//select[@id='jornada_form:tipo']</value>
-      <webElementGuid>5835e284-c4bb-45ff-a82b-d47289bdd144</webElementGuid>
+      <webElementGuid>0fa55a08-c6f4-481e-882f-7975919826ee</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +97,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='jornada_form:idPanelJornada']/table/tbody/tr[4]/td[2]/select</value>
-      <webElementGuid>febb98e6-430c-4e00-9387-29397c8b368b</webElementGuid>
+      <webElementGuid>2b6d73c0-3f51-47f5-b48f-b9323089177c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +105,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Tipo'])[1]/following::select[1]</value>
-      <webElementGuid>aca60bdf-b4f3-402f-b461-62e327202763</webElementGuid>
+      <webElementGuid>6fcc685c-2ba3-42e3-abb8-6032d268a698</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +113,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Acción'])[1]/following::select[2]</value>
-      <webElementGuid>6af55097-c2aa-4276-95d4-427a095802e2</webElementGuid>
+      <webElementGuid>34198cfb-d5e9-495a-a4b0-7c846d50efc2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +121,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Día'])[1]/preceding::select[1]</value>
-      <webElementGuid>77380d51-6a48-4303-bdff-b6eb0894c701</webElementGuid>
+      <webElementGuid>8fe9ef7c-a159-4a44-ae7f-190004d1d6ba</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,7 +129,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='ui-button'])[1]/preceding::select[1]</value>
-      <webElementGuid>8706cc6a-6d7c-4ac0-83a1-1dacef90708f</webElementGuid>
+      <webElementGuid>ebc6b7d2-0745-45b5-a87d-4a79ebca5c44</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -135,7 +137,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[4]/td[2]/select</value>
-      <webElementGuid>70690660-44e9-4ff3-b176-2227ad49cb57</webElementGuid>
+      <webElementGuid>af319e35-a3c6-42fa-bf62-9e501f3ded35</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -147,6 +149,6 @@
 ' or . = '	Seleccionar
 	Diaria
 ')]</value>
-      <webElementGuid>f780761e-4fec-446a-947c-20fa7a60da52</webElementGuid>
+      <webElementGuid>3859628d-f7c3-4b75-addd-79a4c5698e46</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

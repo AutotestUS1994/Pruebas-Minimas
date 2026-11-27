@@ -4,5 +4,6 @@
    <name>1.5.4-Ejecutar Reporte Planilla</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>5d346a13-3272-4ef6-bf0c-1752c0e351f4</testCaseGuid>
 </TestCaseEntity>

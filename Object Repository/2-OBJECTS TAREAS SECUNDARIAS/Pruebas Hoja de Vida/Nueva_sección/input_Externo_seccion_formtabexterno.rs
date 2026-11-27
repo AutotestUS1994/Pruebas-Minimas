@@ -6,15 +6,16 @@
    <elementGuidId>6bd9a514-84e7-4da1-9c97-6bd801b7fdec</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>//tr[10]/td[2]/input
+</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//tr[11]/td[2]/input
-</value>
+         <key>CSS</key>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -22,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>fd980550-a765-44c6-9603-c67a8e4ca0d0</webElementGuid>
+      <webElementGuid>890a1435-9a80-4d20-b1ca-40c6102a0070</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -30,7 +31,7 @@
       <name>id</name>
       <type>Main</type>
       <value>seccion_form:tab:externo</value>
-      <webElementGuid>d353a133-c160-4096-96f5-05c3b19fe012</webElementGuid>
+      <webElementGuid>7304cdd5-3eea-4e89-a94e-1192b6c7b3b7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -38,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>c9adf5e3-1bc4-4771-b7b4-614beb419708</webElementGuid>
+      <webElementGuid>2248414c-0ea6-4eb0-81c8-f6e5a2c190ff</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -46,7 +47,7 @@
       <name>name</name>
       <type>Main</type>
       <value>seccion_form:tab:externo</value>
-      <webElementGuid>c3288ed0-e0a8-4412-8f30-18fd0156d309</webElementGuid>
+      <webElementGuid>f2eb2fe1-6720-464a-8985-807adbd09998</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -54,7 +55,7 @@
       <name>class</name>
       <type>Main</type>
       <value>caja_texto</value>
-      <webElementGuid>f0f2ff6a-ebe3-46c2-9fb4-688ddfe7dde4</webElementGuid>
+      <webElementGuid>08aea5a9-abc9-45bc-a57b-005357524f22</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -62,7 +63,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>10</value>
-      <webElementGuid>c5461f9f-85ce-45a5-ad17-0e8266b711c1</webElementGuid>
+      <webElementGuid>78479a1a-1a7d-44ad-b61c-6900971d8d0e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -70,7 +71,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;seccion_form:tab:externo&quot;)</value>
-      <webElementGuid>1e9860d1-fe1b-4936-a65f-cb2265e5d85d</webElementGuid>
+      <webElementGuid>db338b0a-a6d7-4e46-a196-02cd44875c7d</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -78,7 +79,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='seccion_form:tab:externo']</value>
-      <webElementGuid>20832675-a5d9-4a5e-98a8-b33fa938816b</webElementGuid>
+      <webElementGuid>d14b8573-ddd8-4b37-ae41-019f942d9a61</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -86,7 +87,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='seccion_form:tab:j_idt67']/table/tbody/tr[10]/td[2]/input</value>
-      <webElementGuid>25663293-5d09-46d8-8d67-c4b3f8ddcb1b</webElementGuid>
+      <webElementGuid>39702937-5a76-4515-be16-bf73b6bf5fe6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -94,6 +95,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[10]/td[2]/input</value>
-      <webElementGuid>6206ad1d-3efc-4e3b-b682-b82d9e991e4b</webElementGuid>
+      <webElementGuid>ebfa35ef-07d6-4d3c-aa03-cba89b4dd1e2</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

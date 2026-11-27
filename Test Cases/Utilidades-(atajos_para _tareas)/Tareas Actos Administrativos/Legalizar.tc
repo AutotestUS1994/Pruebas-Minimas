@@ -4,5 +4,6 @@
    <name>Legalizar</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>b4fe5065-b18a-4e69-a133-5b3fb385185f</testCaseGuid>
 </TestCaseEntity>

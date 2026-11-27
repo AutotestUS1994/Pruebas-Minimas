@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//a[contains(text(),'Regresar')]</value>
+         <value>//tr[2]/td/a</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -21,6 +21,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
+      <webElementGuid>fdb778eb-dcb3-4d32-a994-507715d69476</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -28,6 +29,7 @@
       <name>id</name>
       <type>Main</type>
       <value>cancelacion_contrato:j_idt2059</value>
+      <webElementGuid>ae31b4e3-5197-4064-a026-f325bc1319db</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,6 +37,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
+      <webElementGuid>fafdd38d-150b-4246-949b-aad012f4c337</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +45,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-commandlink ui-widget us-boton btn-regresar</value>
+      <webElementGuid>d9b029a9-c419-4f94-ac12-2fdad999a428</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,6 +53,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:&quot;cancelacion_contrato:j_idt2059&quot;,f:&quot;cancelacion_contrato&quot;,u:&quot;areaAplicacion&quot;});return false;</value>
+      <webElementGuid>e0e0b8b7-5101-46da-bc6c-61a09a273ad5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -56,6 +61,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Regresar</value>
+      <webElementGuid>28eb7a88-0017-442a-9335-ed9d6a7b3f82</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,6 +69,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;cancelacion_contrato:j_idt2059&quot;)</value>
+      <webElementGuid>0891b989-cc46-40cd-9b9b-4d34bebc05b0</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -70,6 +77,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@id='cancelacion_contrato:j_idt2059']</value>
+      <webElementGuid>ec5867a9-092c-4f8e-83df-bd215fae8fb9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +85,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//form[@id='cancelacion_contrato']/table/tbody/tr[2]/td/table/tbody/tr/td[2]/table/tbody/tr[2]/td/a</value>
+      <webElementGuid>0e04745b-4adb-41e3-b995-07601bb40033</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -84,6 +93,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'Regresar')]</value>
+      <webElementGuid>18e62c93-8a0f-4d4b-a1ba-0c82fa3c71cc</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +101,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Fecha Pago'])[1]/following::a[1]</value>
+      <webElementGuid>5af371bf-e6f0-49e4-a4ac-15c98887f6ce</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -98,6 +109,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Forma De Pago'])[1]/following::a[1]</value>
+      <webElementGuid>5b8a34a8-4f13-45a8-9d40-603bb7c608a3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -105,6 +117,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Recuperar Incapacidad'])[1]/preceding::a[2]</value>
+      <webElementGuid>c269aebf-bbb6-40b7-ab52-0e5a5765a7fb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -112,6 +125,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Nombre'])[1]/preceding::a[2]</value>
+      <webElementGuid>222402e6-97da-4a02-a3a3-bf7b3ae5c230</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,6 +133,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Regresar']/parent::*</value>
+      <webElementGuid>3aff23e2-912b-497a-9c8d-16c57e824546</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -126,6 +141,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>(//a[contains(@href, '#')])[24]</value>
+      <webElementGuid>1d32e801-c95e-49b9-8b3d-aa052250fb36</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -133,5 +149,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[2]/td/a</value>
+      <webElementGuid>643b3e4c-d8fc-4bfa-aaf7-9f3b1e6572b3</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

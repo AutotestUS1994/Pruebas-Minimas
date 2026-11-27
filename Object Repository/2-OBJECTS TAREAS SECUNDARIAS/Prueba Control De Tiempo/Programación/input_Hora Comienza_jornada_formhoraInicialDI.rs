@@ -6,14 +6,16 @@
    <elementGuidId>476689ab-051c-4852-910a-6c65473e0d3c</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td/table/tbody/tr/td[2]/table/tbody/tr/td/form/div/table[3]/tbody/tr[2]/td[2]/table/tbody/tr[1]/td/input</value>
+         <key>CSS</key>
       </entry>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>&#xd;
+//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td[2]/table/tbody/tr/td/form/div/table[3]/tbody/tr[2]/td[2]/table/tbody/tr[1]/td/input</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>3b9b8cf4-c62c-43eb-832e-6a39d976582f</webElementGuid>
+      <webElementGuid>64dfd148-e07e-49fa-9950-fa8675ba9a5f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -29,7 +31,7 @@
       <name>id</name>
       <type>Main</type>
       <value>jornada_form:horaInicialDI</value>
-      <webElementGuid>2d1f5da0-e9fe-4c93-9314-c91a5c95d0dd</webElementGuid>
+      <webElementGuid>27b79321-41d4-4e46-a08e-aa8a80269721</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>392a483f-103e-41db-839b-8110dcb96363</webElementGuid>
+      <webElementGuid>cb2c21f7-b5e3-4a4d-ba0a-d31fb2e4ac42</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +47,7 @@
       <name>name</name>
       <type>Main</type>
       <value>jornada_form:horaInicialDI</value>
-      <webElementGuid>372e4c7c-bc2b-4e66-acc3-c7ed250b773b</webElementGuid>
+      <webElementGuid>b9a7c7dc-df2d-4977-b1aa-58d0628fef49</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +55,7 @@
       <name>class</name>
       <type>Main</type>
       <value>valor_campo_estandar</value>
-      <webElementGuid>fbb01638-db83-4f51-8b2b-35c9a7f76eb5</webElementGuid>
+      <webElementGuid>6c09d600-45d2-47e8-8a1d-06e98d479581</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +63,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>2</value>
-      <webElementGuid>c3a83e43-432b-48b1-b440-9bbff95b7c82</webElementGuid>
+      <webElementGuid>380748b8-e24c-43ea-a859-e42b337f85f0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +71,7 @@
       <name>onkeypress</name>
       <type>Main</type>
       <value>return entero(event);</value>
-      <webElementGuid>32e990b5-c9a9-4b63-81b8-2483fe7c2fe4</webElementGuid>
+      <webElementGuid>78aca20a-1bc2-481b-930a-c2c6ea3332f5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +79,7 @@
       <name>onblur</name>
       <type>Main</type>
       <value>mojarra.ab(this,event,'blur',0,'jornada_form:paneltotalhoras jornada_form:panelhorario')</value>
-      <webElementGuid>93fbd8f7-500e-4d7a-9370-6013c9339d62</webElementGuid>
+      <webElementGuid>d4bf7505-ff33-4adb-b978-05461791944a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -85,7 +87,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;jornada_form:horaInicialDI&quot;)</value>
-      <webElementGuid>7dc9a4d7-812f-4b3d-a52e-cf98118a4b4f</webElementGuid>
+      <webElementGuid>47d78d0d-5a5b-4664-8095-778758f54b60</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -93,7 +95,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='jornada_form:horaInicialDI']</value>
-      <webElementGuid>8d6d7805-b1a6-4e9f-ba2a-dbaa8fce037d</webElementGuid>
+      <webElementGuid>886ed02e-3ad3-44e3-92e9-006366ff1384</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,7 +103,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='jornada_form:idPanelJornada']/table/tbody/tr[6]/td[2]/table/tbody/tr/td/input</value>
-      <webElementGuid>5dd189f1-677b-414d-a2d6-56d7b764ff14</webElementGuid>
+      <webElementGuid>9e684d95-f52e-4417-969b-2240a5eeabad</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,7 +111,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td[2]/table/tbody/tr/td/input</value>
-      <webElementGuid>d3ca8b66-f916-4c48-9062-3da7ccd6901f</webElementGuid>
+      <webElementGuid>2ec95644-f588-4a5c-9eab-d3e70a7fabeb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -117,6 +119,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@id = 'jornada_form:horaInicialDI' and @type = 'text' and @name = 'jornada_form:horaInicialDI']</value>
-      <webElementGuid>7193d29d-8702-44d4-8108-bd2199753d20</webElementGuid>
+      <webElementGuid>53fc461c-01ac-4140-92e7-016d835fe6b1</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

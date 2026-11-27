@@ -4,5 +4,6 @@
    <name>1.8.8-Transmision_nomina_electronica_mi_planilla</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>4a6f34d1-3ee6-4e5f-9b11-f80d81a24ac9</testCaseGuid>
 </TestCaseEntity>

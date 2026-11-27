@@ -4,5 +4,6 @@
    <name>0.2-Login_detector</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>1bb73ef3-7cad-4fdb-b470-22d6db6a7d85</testCaseGuid>
 </TestCaseEntity>

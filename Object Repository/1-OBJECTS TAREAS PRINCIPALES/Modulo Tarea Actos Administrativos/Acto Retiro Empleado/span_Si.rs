@@ -6,15 +6,17 @@
    <elementGuidId>5dcc5fea-0620-414a-a79c-9b64ef5d1eb0</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//*/text()[normalize-space(.)='Si']/parent::*</value>
-      </entry>
-      <entry>
          <key>BASIC</key>
          <value>//span[starts-with(@id, 'confirmacionGenerar:') and (text() = 'Si' or . = 'Si')]</value>
       </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*/text()[normalize-space(.)='Si']/parent::*&#xd;
+</value>
+      </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -22,6 +24,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
+      <webElementGuid>22577eb4-a6ef-430b-928f-859cd38a85b7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -29,6 +32,7 @@
       <name>id</name>
       <type>Main</type>
       <value>confirmacionGenerar:</value>
+      <webElementGuid>fd2e2312-76bb-4b52-b740-3aae8bcd582d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -36,6 +40,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Si</value>
+      <webElementGuid>7a59415a-2d1d-4d1d-b13b-b7e0a2786890</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -43,6 +48,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;confirmacionGenerar:j_idt775:_t778&quot;)</value>
+      <webElementGuid>767b908a-d1f6-4358-a58b-a1f4e652dd69</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -50,6 +56,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//span[@id='confirmacionGenerar:j_idt775:_t778']</value>
+      <webElementGuid>27b6a4a9-877f-4a99-850d-cedcc3f0f3f0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -57,6 +64,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//a[@id='confirmacionGenerar:j_idt775:_t777']/span</value>
+      <webElementGuid>5827e05a-0bfa-4838-bfb9-00954e3d2881</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -64,6 +72,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Desea generar archivo'])[1]/following::span[2]</value>
+      <webElementGuid>7f62eba4-3fe5-45eb-b090-b449ce64214e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,6 +80,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='close'])[1]/following::span[2]</value>
+      <webElementGuid>4edfaff1-da1e-4822-bec2-28f3cf4dee90</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -78,6 +88,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='No'])[1]/preceding::span[1]</value>
+      <webElementGuid>fb5eb188-ca91-4059-af72-7da1cb147105</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,6 +96,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)=concat('id(', '&quot;', 'confirmacionGenerar:j_idt775:_t778', '&quot;', ')')])[1]/preceding::span[19]</value>
+      <webElementGuid>49338c11-b0b8-43cc-be51-5a51946aa936</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -92,5 +104,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div/table/tbody/tr[2]/td/table/tbody/tr/td/table/tbody/tr/td/a/span</value>
+      <webElementGuid>c537ec3f-f9a0-4a68-a4a2-8050a68db596</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

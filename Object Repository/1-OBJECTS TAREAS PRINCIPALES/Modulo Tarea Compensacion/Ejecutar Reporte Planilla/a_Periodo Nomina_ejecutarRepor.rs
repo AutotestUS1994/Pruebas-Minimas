@@ -6,12 +6,12 @@
    <elementGuidId>b281b978-59a7-4bc1-a0e6-fa10a301df53</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//td[2]/table/tbody/tr/td[3]/a</value>
-      </entry>
-      <entry>
          <key>BASIC</key>
          <value>//a[@class = 'iceCmdLnk btn_popupInformacion' and @href = 'javascript:;' and starts-with(@id, 'ejecutarReportePlanilla:')]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id=&quot;ejecutarReportePlanilla:j_idt81&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -22,6 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
+      <webElementGuid>f73d7191-9f11-438f-a033-d1604300a96b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -29,6 +30,7 @@
       <name>class</name>
       <type>Main</type>
       <value>iceCmdLnk btn_popupInformacion</value>
+      <webElementGuid>bea59e12-7cd5-4338-9a1b-6bb16d068ba8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -36,6 +38,7 @@
       <name>href</name>
       <type>Main</type>
       <value>javascript:;</value>
+      <webElementGuid>e9893ff3-758f-4bf8-9752-2623ed722447</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -43,6 +46,7 @@
       <name>id</name>
       <type>Main</type>
       <value>ejecutarReportePlanilla:</value>
+      <webElementGuid>e76593ed-2328-4db5-bf1d-d9f480ae5e7a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -50,6 +54,7 @@
       <name>onblur</name>
       <type>Main</type>
       <value>setFocus('');</value>
+      <webElementGuid>ebfe56fa-e085-486c-b5b0-ffe15050df2d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -57,6 +62,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>var form=formOf(this);form['ejecutarReportePlanilla:j_idcl'].value='ejecutarReportePlanilla:j_idt98';iceSubmit(form,this,event);form['ejecutarReportePlanilla:j_idcl'].value='';return false;</value>
+      <webElementGuid>b4893683-d3ad-4866-993f-3d9c63ffe989</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -64,6 +70,7 @@
       <name>onfocus</name>
       <type>Main</type>
       <value>setFocus(this.id);</value>
+      <webElementGuid>774884b6-b6c0-485c-aa47-f7ae115318c4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,6 +78,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;ejecutarReportePlanilla:j_idt98&quot;)</value>
+      <webElementGuid>037c335b-f175-4b10-aaa6-e4ee01eb6700</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -78,6 +86,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@id='ejecutarReportePlanilla:j_idt98']</value>
+      <webElementGuid>7194ffb3-5427-4936-bfdf-898088cf830e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,6 +94,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//span[@id='ejecutarReportePlanilla:_t92']/table/tbody/tr/td[2]/table/tbody/tr/td[3]/a</value>
+      <webElementGuid>eb7fc668-76ae-4eaa-b7bb-f81ef2136cbc</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -92,6 +102,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Periodo Nomina'])[1]/following::a[1]</value>
+      <webElementGuid>1c646736-5998-4b5a-95b6-cdf327574f18</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -99,6 +110,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='AAAAAAAAAAAAA'])[2]/following::a[1]</value>
+      <webElementGuid>3949f788-196e-4a4f-a3fa-0cf07b126338</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -106,6 +118,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Línea de Costo'])[1]/preceding::a[1]</value>
+      <webElementGuid>9318be4a-e675-4e59-93d0-05b5ce888f9e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -113,6 +126,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Aplicar'])[1]/preceding::a[1]</value>
+      <webElementGuid>f037da63-443b-487c-a393-99e440541bbd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -120,6 +134,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>(//a[contains(@href, 'javascript:;')])[6]</value>
+      <webElementGuid>e835c830-ea96-4a69-8038-c028b2e19a40</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,5 +142,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td[2]/table/tbody/tr/td[3]/a</value>
+      <webElementGuid>a636a1a6-7cd9-465d-b16a-b5952c71c150</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

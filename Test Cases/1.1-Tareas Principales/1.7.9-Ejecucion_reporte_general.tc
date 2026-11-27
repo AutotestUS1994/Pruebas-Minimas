@@ -4,5 +4,6 @@
    <name>1.7.9-Ejecucion_reporte_general</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>c256aca3-7f0b-4f0a-8611-8ce7faed5675</testCaseGuid>
 </TestCaseEntity>

@@ -7,13 +7,15 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//td[2]/select</value>
+         <value>//td[2]/select&#xd;
+/html/body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/form[1]/div/div[2]/div[2]/table[1]/tbody/tr[2]/td[2]/select</value>
       </entry>
       <entry>
          <key>CSS</key>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,6 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
+      <webElementGuid>26665e06-faa2-484f-87e1-2a68deb40fe6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -28,6 +31,7 @@
       <name>id</name>
       <type>Main</type>
       <value>formListadoEventos:pIMomentoEvento</value>
+      <webElementGuid>3370eaa6-6eef-46cc-b4c7-ae0665d04231</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,6 +39,7 @@
       <name>name</name>
       <type>Main</type>
       <value>formListadoEventos:pIMomentoEvento</value>
+      <webElementGuid>1cea456e-f92d-416e-884c-bab9f02461da</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +47,7 @@
       <name>class</name>
       <type>Main</type>
       <value>valor_campo_estandar</value>
+      <webElementGuid>ed87f37f-f9a4-4e5e-84f4-f1a349611bd2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,6 +55,7 @@
       <name>size</name>
       <type>Main</type>
       <value>1</value>
+      <webElementGuid>70220ee6-480c-4341-827d-7a6d6eee0ae3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -58,6 +65,7 @@
       <value>	-- Seleccione --
 	prueba-S-SH
 </value>
+      <webElementGuid>ed13d2b7-5ac0-424a-8809-903bd447e4c8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,6 +73,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;formListadoEventos:pIMomentoEvento&quot;)</value>
+      <webElementGuid>c3b9f09d-9920-4b6c-a76d-c7bec814cf3c</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -72,6 +81,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//select[@id='formListadoEventos:pIMomentoEvento']</value>
+      <webElementGuid>faa61502-3cd9-4138-bf38-9b2b27204e3f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,6 +89,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='formListadoEventos:j_idt150_content']/div[2]/table/tbody/tr[2]/td[2]/select</value>
+      <webElementGuid>8fd55e65-c062-4af4-adf4-830e1b48b172</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -86,6 +97,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Momento Evento *'])[1]/following::select[1]</value>
+      <webElementGuid>02f9496d-08f8-4e35-91f2-4e60117e873d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,6 +105,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Nombre *'])[2]/following::select[1]</value>
+      <webElementGuid>8de79c3f-3637-46be-9058-ac7557314110</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -100,6 +113,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Estado *'])[1]/preceding::select[1]</value>
+      <webElementGuid>46862698-ad7b-4677-9bcf-e55fbb571b15</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -107,6 +121,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Empresa'])[1]/preceding::select[2]</value>
+      <webElementGuid>c6c72a2b-c44c-4e7e-8310-bba48b4aceac</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -114,5 +129,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td[2]/select</value>
+      <webElementGuid>77b80c5e-2f4a-484c-8852-6b433073fe1b</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

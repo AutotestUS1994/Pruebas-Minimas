@@ -4,5 +4,6 @@
    <name>1.5.6 Reporte Nomina Electronica</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>7a9768d4-7824-4bfc-a103-9d3c8ef96027</testCaseGuid>
 </TestCaseEntity>

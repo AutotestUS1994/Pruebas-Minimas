@@ -10,10 +10,12 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td/table/tbody/tr/td[2]/table/tbody/tr/td/form/div/table[3]/tbody/tr[3]/td[2]/span/input</value>
+         <value>&#xd;
+//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td[2]/table/tbody/tr/td/form/div/table[3]/tbody/tr[3]/td[2]/span/input</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>c785cf4d-52df-4a94-9257-98ff49b184b6</webElementGuid>
+      <webElementGuid>4cd1b6cc-0624-4a12-941c-4139fd0bdfab</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,7 +31,7 @@
       <name>id</name>
       <type>Main</type>
       <value>jornada_form:diaDI_input</value>
-      <webElementGuid>e1814521-2079-40fb-8134-e7f533c495f6</webElementGuid>
+      <webElementGuid>f2bf6045-e3ea-4959-b6fb-80d658273ddc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +39,7 @@
       <name>name</name>
       <type>Main</type>
       <value>jornada_form:diaDI_input</value>
-      <webElementGuid>291b8370-9776-4316-91ef-7ad7433dee46</webElementGuid>
+      <webElementGuid>e5b06661-3a29-4e63-9443-c2bba275f110</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +47,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>2035041d-9493-49fb-8101-75215393aec6</webElementGuid>
+      <webElementGuid>5e4f1167-eb13-49fd-b9a9-dc663952f525</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +55,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-inputfield ui-widget ui-state-default ui-corner-all hasDatepicker ui-state-focus ui-state-hover</value>
-      <webElementGuid>2dab2e02-31fc-4fa7-bf59-6b431b863630</webElementGuid>
+      <webElementGuid>72686456-27e4-4603-bc59-ee6bcacd7cf1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +63,7 @@
       <name>role</name>
       <type>Main</type>
       <value>textbox</value>
-      <webElementGuid>ceb9a05d-a951-4f39-a156-67375145b546</webElementGuid>
+      <webElementGuid>7dc088da-7db7-41d8-aac5-1d099ec0a141</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +71,7 @@
       <name>aria-disabled</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>34581860-85c0-4ae1-9be0-23781f3fdee6</webElementGuid>
+      <webElementGuid>8e5ab3e2-b4c5-4c4d-8e4b-879339283d31</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +79,7 @@
       <name>aria-readonly</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>eb6a5fa7-7f24-4d50-bf07-fc47bed335f1</webElementGuid>
+      <webElementGuid>797a1a2f-401d-4e5d-bee7-c01dbe810114</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -85,7 +87,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;jornada_form:diaDI_input&quot;)</value>
-      <webElementGuid>dff9718d-c1a7-4b44-96cb-c7f01fe8b044</webElementGuid>
+      <webElementGuid>08c23fd2-eb78-4e0e-aa29-1fb25ed9cb13</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +95,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='jornada_form:diaDI_input']</value>
-      <webElementGuid>3e005a86-1a70-4e4d-a7b8-82d7904199a6</webElementGuid>
+      <webElementGuid>8ddbc38d-4f99-47d3-a6b3-f9e62de29cb0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,7 +103,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//span[@id='jornada_form:diaDI']/input</value>
-      <webElementGuid>368e2ac7-66bf-45f0-8e2d-1e75b53ef100</webElementGuid>
+      <webElementGuid>6bf4f18b-5986-4038-ae36-f5c9125b59e3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,7 +111,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td[2]/span/input</value>
-      <webElementGuid>6b2f8315-318a-4152-8079-22a1f115f832</webElementGuid>
+      <webElementGuid>d0a7d016-c95b-4039-8e36-ced70a2d19b2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -117,6 +119,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@id = 'jornada_form:diaDI_input' and @name = 'jornada_form:diaDI_input' and @type = 'text']</value>
-      <webElementGuid>46943dd3-d535-4576-8373-afb1c3d3b7d3</webElementGuid>
+      <webElementGuid>2def7e5e-fcec-4c9d-844a-3f0b960c4adc</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

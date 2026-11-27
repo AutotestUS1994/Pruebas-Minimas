@@ -15,7 +15,7 @@ import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
-import javax.xml.bind.annotation.XmlElementDecl.GLOBAL as GLOBAL
+//import javax.xml.bind.annotation.XmlElementDecl.GLOBAL as GLOBAL
 import com.kms.katalon.core.annotation.Keyword as Keyword
 import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
 import com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword as WebUIAbstractKeyword
@@ -688,19 +688,17 @@ if (Navegador == 'Firefox') {
     r15 = 'ok'
 
     r16 = 'ok'
-}
-
-//Assert.assertTrue(archivoDescargado(rutaA, Archivo, Archivo1, Archivo2, Archivo3, Archivo4, Archivo5, Archivo6, Archivo7, 
-       // Archivo8, Archivo9, Archivo10, Archivo11, Archivo12, Archivo13, Archivo14, Archivo15, r1, r2, r3, r4, r5, r6, r7, 
-        //r8, r9, r10, r11, r12, r13, r14, r15, r16 //----------------------------------------------------
-        //-----------------------------------------------------
-        //-----------------------------------------------------
-        //-----------------------------------------------------
-        //-----------------------------------------------------
-        //-----------------------------------------------------
-        //-----------------------------------------------------
-        //) //-----------------------------------------------------
-   // ) //------------------------------------------------------
+} //Assert.assertTrue(archivoDescargado(rutaA, Archivo, Archivo1, Archivo2, Archivo3, Archivo4, Archivo5, Archivo6, Archivo7, 
+// Archivo8, Archivo9, Archivo10, Archivo11, Archivo12, Archivo13, Archivo14, Archivo15, r1, r2, r3, r4, r5, r6, r7, 
+//r8, r9, r10, r11, r12, r13, r14, r15, r16 //----------------------------------------------------
+//-----------------------------------------------------
+//-----------------------------------------------------
+//-----------------------------------------------------
+//-----------------------------------------------------
+//-----------------------------------------------------
+//-----------------------------------------------------
+//) //-----------------------------------------------------
+// ) //------------------------------------------------------
 //------------------------------------------------------
 //-------------------------------------------------------
 //-------------------------------------------------------

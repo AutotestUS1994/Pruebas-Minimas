@@ -4,5 +4,6 @@
    <name>1.1.4-Crear Periodos Internos de cada Nomina</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>0fc20bae-8356-47a9-946a-00d8ffa770f3</testCaseGuid>
 </TestCaseEntity>

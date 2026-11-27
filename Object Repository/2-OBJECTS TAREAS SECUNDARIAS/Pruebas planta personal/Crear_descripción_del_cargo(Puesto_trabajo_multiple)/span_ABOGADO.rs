@@ -10,10 +10,11 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//div[2]/div/div/table/tbody/tr[2]/td[2]/span</value>
+         <value>//div[2]/div/div[1]/table/tbody/tr[1]/td[2]/span</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,6 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
+      <webElementGuid>e20a72ad-0b19-490a-9102-e79d0e6a51a2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -28,6 +30,7 @@
       <name>class</name>
       <type>Main</type>
       <value>valor_campo</value>
+      <webElementGuid>16f0a946-fb8a-4264-affe-1378c41bbe29</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,6 +38,7 @@
       <name>text</name>
       <type>Main</type>
       <value>ABOGADO</value>
+      <webElementGuid>42b0b714-fe7b-4e29-b39b-6c236d85c1f1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +46,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;popupCargo_Form:j_idt627_data&quot;)/tr[@class=&quot;ui-widget-content ui-datatable-odd ui-datatable-selectable fila_tabla_ace ui-state-hover&quot;]/td[2]/span[@class=&quot;valor_campo&quot;]</value>
+      <webElementGuid>23eea7c2-5eaf-43cd-ab94-80631c9c18a5</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -49,6 +54,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//tbody[@id='popupCargo_Form:j_idt627_data']/tr[2]/td[2]/span</value>
+      <webElementGuid>ae672c14-f2c4-4d16-8b6c-e8177b28f082</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -56,6 +62,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='.'])[1]/following::span[2]</value>
+      <webElementGuid>ce81ad49-2afa-4159-957d-7975075e778d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,6 +70,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Nivel Cargo'])[1]/following::span[5]</value>
+      <webElementGuid>3629f291-295b-4ecc-8369-bb94fde34dc4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -70,6 +78,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='.'])[2]/preceding::span[1]</value>
+      <webElementGuid>45e4ddc8-7760-4ac1-a27f-8b0ff1bf6f27</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +86,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='ABOGADO JUNIOR'])[1]/preceding::span[3]</value>
+      <webElementGuid>2dde0af4-e9da-411d-a077-b6a9b628e4c9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -84,6 +94,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/div/table/tbody/tr[2]/td[2]/span</value>
+      <webElementGuid>f63d589b-0066-4a4b-88c5-cbc12571dfa4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,5 +102,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//span[(text() = 'ABOGADO' or . = 'ABOGADO')]</value>
+      <webElementGuid>19d9a676-8163-4ca5-a67b-1cbd0a7e6e15</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

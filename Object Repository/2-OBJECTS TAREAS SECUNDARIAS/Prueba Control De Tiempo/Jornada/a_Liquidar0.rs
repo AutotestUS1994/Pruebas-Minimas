@@ -6,14 +6,15 @@
    <elementGuidId>a4759797-2a07-440f-ad75-eb8f07b853d1</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td/table/tbody/tr/td[2]/table/tbody/tr[2]/td/form/table/tbody/tr[3]/td/a</value>
+         <key>CSS</key>
       </entry>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td[2]/table/tbody/tr[2]/td/form/table/tbody/tr[3]/td/a</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>db6a6dcc-d01e-4450-83d2-57d8a22d0a4b</webElementGuid>
+      <webElementGuid>8d5cc7bb-355c-4f88-8b57-f1d0d1fa9477</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -29,7 +30,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_persona:j_idt345</value>
-      <webElementGuid>628fac78-eaae-4ecb-8494-cf8f7552cf8d</webElementGuid>
+      <webElementGuid>6f367fb1-c639-4b2b-b246-4c1412bca0bb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +38,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
-      <webElementGuid>e5f31fae-daf1-4a5e-b5c1-a7ab3737d7f5</webElementGuid>
+      <webElementGuid>ff06a87e-95df-4ab3-8f24-8d5ba08862c6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +46,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-commandlink ui-widget us-boton btn-generar</value>
-      <webElementGuid>1f9b68c7-8039-4a08-a90b-cc7ca08e0376</webElementGuid>
+      <webElementGuid>c0bdec45-dd29-432e-9bc6-6d124a3eb063</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +54,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:&quot;form_persona:j_idt345&quot;,f:&quot;form_persona&quot;,u:&quot;areaAplicacion&quot;});return false;</value>
-      <webElementGuid>a47dda99-4989-431f-87db-d86cd24709b1</webElementGuid>
+      <webElementGuid>ab557619-0b02-4b49-974a-525a5db384c7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +62,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Liquidar</value>
-      <webElementGuid>f22ecec1-8c32-479a-8a6a-9e59b913d3c9</webElementGuid>
+      <webElementGuid>57d7ee70-bcff-4822-be8b-b7ff2be2b2ad</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +70,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_persona:j_idt345&quot;)</value>
-      <webElementGuid>5ffcae7b-d294-44fa-85cf-ecc7f9a5bfc8</webElementGuid>
+      <webElementGuid>65f21637-8c8f-4381-b7eb-6c3d9b9edbc6</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -77,7 +78,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@id='form_persona:j_idt345']</value>
-      <webElementGuid>57399156-24d4-4e5c-9172-81e8155519d9</webElementGuid>
+      <webElementGuid>d160c2e2-61a9-473f-90c5-852f9ffce86e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +86,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//span[@id='form_persona:jornada']/table[2]/tbody/tr/td/table/tbody/tr[3]/td/a</value>
-      <webElementGuid>61c6734c-a2b8-4eef-a36f-16cb8bde9f52</webElementGuid>
+      <webElementGuid>bde17591-f409-4246-a47e-22cc06815e81</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +94,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'Liquidar')]</value>
-      <webElementGuid>3d45addc-4a2d-45af-b19a-e9e5342480b1</webElementGuid>
+      <webElementGuid>1f018213-942e-4bf6-ac0e-7e57a818e4dd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,7 +102,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Diaria'])[1]/following::a[1]</value>
-      <webElementGuid>7986f81d-5d23-4903-9cd4-2315f96a119a</webElementGuid>
+      <webElementGuid>abdf9458-9d38-44ee-8f7e-2b0025ffd5b8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,7 +110,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Jornada'])[4]/preceding::a[2]</value>
-      <webElementGuid>e4485223-8a2a-4262-94cf-3b803ec1cef1</webElementGuid>
+      <webElementGuid>750ed45f-d1f1-47e3-9904-321002710a0a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -117,7 +118,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Proceso'])[1]/preceding::a[2]</value>
-      <webElementGuid>7b340cf6-c453-42c0-86d5-b0c961fe418b</webElementGuid>
+      <webElementGuid>ad5784d0-4d81-4dbe-82eb-22c88c406d62</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -125,7 +126,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Liquidar']/parent::*</value>
-      <webElementGuid>6fcc92a1-2c0d-44d7-b13e-c6e5d1d12d99</webElementGuid>
+      <webElementGuid>23d055e1-df5a-479c-859d-77506e358ce2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -133,7 +134,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>(//a[contains(@href, '#')])[38]</value>
-      <webElementGuid>a5b9c1a2-05a9-4a7c-9dac-4eb977ba0832</webElementGuid>
+      <webElementGuid>d9a2ce49-81eb-4566-89d7-aaac8c79d930</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -141,7 +142,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[3]/td/a</value>
-      <webElementGuid>e6c51f35-5224-4029-b188-f19a62dc4401</webElementGuid>
+      <webElementGuid>124f6553-0f6e-4727-8406-ad89b3d486da</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -149,6 +150,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@id = 'form_persona:j_idt345' and @href = '#' and (text() = 'Liquidar' or . = 'Liquidar')]</value>
-      <webElementGuid>44f2804f-e1e3-4987-bf40-ebe740f5b3dd</webElementGuid>
+      <webElementGuid>1dd66db2-4562-4793-9975-c9c3ff0a20b0</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

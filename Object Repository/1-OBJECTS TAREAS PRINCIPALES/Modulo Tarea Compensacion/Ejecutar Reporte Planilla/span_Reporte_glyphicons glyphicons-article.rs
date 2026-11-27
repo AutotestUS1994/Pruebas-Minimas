@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>(.//*[normalize-space(text()) and normalize-space(.)='Reporte'])[1]/following::span[2]</value>
+         <value>//body/div[1]/div[4]/div/table/tbody/tr[4]/td/table/tbody/tr/td/form/div/div[2]/div[2]/div[1]/div/a[1]/div/span[1]</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -22,6 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
+      <webElementGuid>d420859d-620e-4c85-99ea-166a350703b1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,6 +30,7 @@
       <name>class</name>
       <type>Main</type>
       <value>glyphicons glyphicons-article</value>
+      <webElementGuid>de798bce-6b9e-4e62-892b-593fd00b309d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -36,6 +38,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;popupManejoReporte_form:j_idt179&quot;)/div[1]/span[@class=&quot;glyphicons glyphicons-article&quot;]</value>
+      <webElementGuid>d46cddc7-fc10-41fd-9d3d-21bddb66ffc9</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -43,6 +46,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//a[@id='popupManejoReporte_form:j_idt179']/div/span</value>
+      <webElementGuid>20f871c2-da25-4366-a674-9d24d6b4ffee</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -50,5 +54,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//a/div/span</value>
+      <webElementGuid>41510c01-a729-4e59-8811-f9484e57022a</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

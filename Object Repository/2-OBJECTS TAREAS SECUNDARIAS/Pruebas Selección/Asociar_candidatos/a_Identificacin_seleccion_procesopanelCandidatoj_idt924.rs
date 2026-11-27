@@ -7,13 +7,14 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td[2]/form/table/tbody/tr/td/div/div/div/table/tbody/tr[1]/td/table/tbody/tr[1]/td[3]/a</value>
+         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td[2]/table/tbody/tr[2]/td/form[1]/table/tbody/tr/td/div/div/div/table/tbody/tr[1]/td/table/tbody/tr[1]/td[3]/a</value>
       </entry>
       <entry>
          <key>CSS</key>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>7fea60e0-1865-46c7-9886-44285efbe04f</webElementGuid>
+      <webElementGuid>b95bee9f-a518-4fd5-8f3f-3e606f438aab</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -29,7 +30,7 @@
       <name>id</name>
       <type>Main</type>
       <value>seleccion_proceso:panelCandidato:j_idt924</value>
-      <webElementGuid>575466da-20db-4d5b-876a-edf958773420</webElementGuid>
+      <webElementGuid>244f6a85-a62b-49c8-a647-d19ef60381ec</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +38,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
-      <webElementGuid>e6f8f390-23a5-4356-8a89-29b49e16debf</webElementGuid>
+      <webElementGuid>8112f067-b015-4b8e-b4ec-655bd16736d7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +46,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-commandlink ui-widget btn_popupInformacion</value>
-      <webElementGuid>93ebf4aa-54c1-401e-921d-b07756dcfbfa</webElementGuid>
+      <webElementGuid>1324b860-0318-4f83-baf4-26d0063eb47d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +54,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:&quot;seleccion_proceso:panelCandidato:j_idt924&quot;,f:&quot;seleccion_proceso&quot;,u:&quot;areaAplicacion&quot;});return false;</value>
-      <webElementGuid>302bf7f2-b713-422e-b7c9-a215e4c836f7</webElementGuid>
+      <webElementGuid>7a1d5082-9248-4be1-acfd-77ad57f1f7c3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +62,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;seleccion_proceso:panelCandidato:j_idt924&quot;)</value>
-      <webElementGuid>1fe48c17-25b0-4bb5-be11-bb0bf02c03e0</webElementGuid>
+      <webElementGuid>2bcbfff7-23d2-489c-85e7-fafc4f7b6e0a</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -69,7 +70,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@id='seleccion_proceso:panelCandidato:j_idt924']</value>
-      <webElementGuid>eb13c344-af45-481b-84b0-f14ded2580e9</webElementGuid>
+      <webElementGuid>74a75df6-7d03-4f4a-88f1-08521527227f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +78,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='seleccion_proceso:panelCandidato:tabCandidato']/table/tbody/tr/td/table/tbody/tr/td[3]/a</value>
-      <webElementGuid>02ab9703-4303-4b0f-8472-0ffb6c156662</webElementGuid>
+      <webElementGuid>a5716e9b-85ba-419f-9fcc-5b6f03cfd1cb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,15 +86,17 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>(//a[contains(@href, '#')])[51]</value>
-      <webElementGuid>c65d9eaf-9bf0-4f20-a775-5b2ad9581827</webElementGuid>
+      <webElementGuid>bc4cb84c-2766-4555-a452-13d805261296</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:position</name>
       <type>Main</type>
-      <value>//td/table/tbody/tr/td[3]/a</value>
-      <webElementGuid>28cc970d-a093-47a2-a865-65236eef32be</webElementGuid>
+      <value>//div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/table/tbody/tr/td[2]/form/table/tbody/tr/td/div/div/div/table/tbody/tr[1]/td/table/tbody/tr[1]/td[3]/a&#xd;
+&#xd;
+</value>
+      <webElementGuid>e6ce3711-481e-4192-ac22-61ffc30ac2d3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,6 +104,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@id = 'seleccion_proceso:panelCandidato:j_idt924' and @href = '#']</value>
-      <webElementGuid>2d6d425f-d5f3-44bb-a1f8-9973af9bfb60</webElementGuid>
+      <webElementGuid>5f2415a6-dc7f-4709-96fb-8935fe103a4b</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

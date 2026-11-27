@@ -1,6 +1,6 @@
 import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
-import com.sun.xml.internal.ws.api.pipe.NextAction as NextAction
+//import com.sun.xml.internal.ws.api.pipe.NextAction as NextAction
 import org.openqa.selenium.By as By
 import org.openqa.selenium.WebDriver as WebDriver
 import org.openqa.selenium.chrome.ChromeDriver as ChromeDriver
@@ -35,14 +35,16 @@ String user = GlobalVariable.G_Usuario
 
 HttpURLConnection connection = connectToUrl(login)
 
-boolean flag = connection.connected
+//boolean flag = connection.connected
+int responseCode = connection.getResponseCode()
 
-println('Valor_ori: ' + flag)
-
-if (flag) {
-    WebUI.navigateToUrl(login)
+println('Código de respuesta: ' + responseCode)
+//if (flag) {
+//    WebUI.navigateToUrl(login)
+//}
+if(responseCode ==200) {
+	WebUI.navigateToUrl(login)
 }
-
 if (WebUI.waitForElementVisible(findTestObject('0-Login/0.1-Login/input_Olvid mi Clave_loginpassword'), 0)) {
     zoom()
 }

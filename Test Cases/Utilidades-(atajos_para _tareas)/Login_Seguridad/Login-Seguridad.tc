@@ -4,5 +4,6 @@
    <name>Login-Seguridad</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>accc2f23-358b-4e69-817e-645b9035f38c</testCaseGuid>
 </TestCaseEntity>

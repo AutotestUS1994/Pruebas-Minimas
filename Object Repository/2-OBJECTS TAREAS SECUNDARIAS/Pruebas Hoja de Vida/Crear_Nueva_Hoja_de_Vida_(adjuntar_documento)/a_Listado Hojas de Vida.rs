@@ -14,6 +14,7 @@
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,6 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
+      <webElementGuid>0bdc648f-89c2-4ecf-b8dc-37401be7eda4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -28,6 +30,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
+      <webElementGuid>69412bbc-c206-43e9-8387-ffffcdab38fc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -35,6 +38,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>mojarra.ab('j_idt39:main',event,'click','@this',0,{'params':{'co.com.unionsoluciones.custommenu.url':'f8a1782fa4b341d2aeec4ba968baf7fe'}}); return false</value>
+      <webElementGuid>80db1642-af9f-4c5f-940e-17d315ea3671</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +46,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Listado Hojas de Vida</value>
+      <webElementGuid>9bdafe98-8682-4536-95d4-1e320c57c3c5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,6 +54,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;j_idt39:main&quot;)/ul[@class=&quot;us-main-menu&quot;]/li[@class=&quot;principales&quot;]/ul[1]/li[@class=&quot;principales&quot;]/a[1]</value>
+      <webElementGuid>f2f0be73-ba0c-470e-acaa-3c66a0cb3c3f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -56,6 +62,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@onclick=&quot;mojarra.ab('j_idt39:main',event,'click','@this',0,{'params':{'co.com.unionsoluciones.custommenu.url':'f8a1782fa4b341d2aeec4ba968baf7fe'}}); return false&quot;]</value>
+      <webElementGuid>50d42d24-f4bc-475b-8706-adb21e652bf2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,6 +70,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//nav[@id='j_idt39:main']/ul/li[3]/ul/li[4]/a</value>
+      <webElementGuid>8a55eef3-0b4f-4b32-a5a8-5f9a64e5631e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -70,6 +78,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'Listado Hojas de Vida')]</value>
+      <webElementGuid>da79554b-99b0-4221-92e8-55147ee2ce96</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +86,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Nueva Hoja Vida'])[1]/following::a[5]</value>
+      <webElementGuid>d9a8418a-5364-4e4e-9819-c54648226bff</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -84,6 +94,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Parametros de Formularios'])[1]/following::a[9]</value>
+      <webElementGuid>4d904c7a-9215-4c37-93ab-ee3a2e9b23ce</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +102,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='bienvenido a'])[1]/preceding::a[9]</value>
+      <webElementGuid>c8db31af-878d-4929-b62d-2d74103facd8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -98,6 +110,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Hoja de Vida'])[2]/preceding::a[9]</value>
+      <webElementGuid>1fb5c1d9-c4cf-4edb-be48-015809845f6a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -105,6 +118,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Listado Hojas de Vida']/parent::*</value>
+      <webElementGuid>a6669d56-9e05-4a12-b6e8-e06576e00391</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -112,6 +126,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>(//a[contains(@href, '#')])[29]</value>
+      <webElementGuid>783544e4-b17a-4830-8f58-2ad7925bcdda</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,5 +134,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//li[3]/ul/li[4]/a</value>
+      <webElementGuid>7e376e1a-95b1-4873-8a09-15fcee41b387</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

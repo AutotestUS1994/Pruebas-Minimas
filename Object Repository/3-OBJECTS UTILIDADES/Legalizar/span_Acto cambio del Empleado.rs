@@ -6,15 +6,15 @@
    <elementGuidId>73c69b4c-86aa-486d-98f6-6bb7168b90db</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value></value>
-      </entry>
-      <entry>
          <key>XPATH</key>
          <value>//*/text()[normalize-space(.)='Acto cambio del Empleado']/parent::*</value>
       </entry>
+      <entry>
+         <key>CSS</key>
+      </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -22,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>206de992-8666-4f41-b3f3-0f52460f90ab</webElementGuid>
+      <webElementGuid>8acfee97-f849-44b5-9d7f-ed9e8c767d42</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -30,7 +30,7 @@
       <name>class</name>
       <type>Main</type>
       <value>label-acto</value>
-      <webElementGuid>60caf49e-a6a1-482c-ba40-ad6cb0fe4bbb</webElementGuid>
+      <webElementGuid>b2a0babe-70fa-4814-a25b-93e7ca24d164</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -38,7 +38,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Acto cambio del Empleado</value>
-      <webElementGuid>bcd2a1b6-0ad6-4bfb-9321-97c0d1601bef</webElementGuid>
+      <webElementGuid>c15ede1c-ed74-4efe-a631-a84c627e646f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -46,7 +46,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_ActosAdministrativos:tabla_actos:1:j_idt67&quot;)/span[@class=&quot;label-acto&quot;]</value>
-      <webElementGuid>04bc03a3-cda8-403b-a32d-7ba7099010b8</webElementGuid>
+      <webElementGuid>ef239fde-ed05-465d-9e2e-2a5459239f1d</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -54,7 +54,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//a[@id='form_ActosAdministrativos:tabla_actos:1:j_idt67']/span</value>
-      <webElementGuid>8b4033d6-c67b-4793-a016-5a42a67a67e0</webElementGuid>
+      <webElementGuid>1f439fb6-c05f-4132-aabd-8378538a8cb1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -62,7 +62,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Actos'])[1]/following::span[2]</value>
-      <webElementGuid>cf79566b-cfcd-4c28-beb2-7ef8c53fcd47</webElementGuid>
+      <webElementGuid>bdc61697-b4ca-4db6-9514-f2853c8e142a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -70,7 +70,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Parametros de Formularios'])[1]/following::span[3]</value>
-      <webElementGuid>51b66f98-90c9-45ae-8b8d-7bdd61a52e55</webElementGuid>
+      <webElementGuid>fbbaa10b-f7e4-46b8-96cd-25692c3b10f3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -78,7 +78,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Actos especiales'])[1]/preceding::span[1]</value>
-      <webElementGuid>e7919ad0-e637-4f3c-bbb3-e7277f858819</webElementGuid>
+      <webElementGuid>52fdbd37-da81-4b83-a6c7-4ea25370c5ac</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -86,7 +86,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Actos Ausencia'])[1]/preceding::span[2]</value>
-      <webElementGuid>b227bec7-0310-4e9c-96a5-45448e94501e</webElementGuid>
+      <webElementGuid>36bcd44b-7abd-4b1e-be0e-2fe7582f71d5</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -94,7 +94,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Acto cambio del Empleado']/parent::*</value>
-      <webElementGuid>324016f6-f391-4e34-a0b4-7cb1ad4a1401</webElementGuid>
+      <webElementGuid>3831b4c9-4863-4286-baaa-156f821c790c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -102,7 +102,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/table/tbody/tr/td/a/span</value>
-      <webElementGuid>90124e84-c8f8-487f-a6bd-08cc8eba9e1c</webElementGuid>
+      <webElementGuid>257af999-b3af-4615-a6b7-e058da55f360</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -110,6 +110,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//span[(text() = 'Acto cambio del Empleado' or . = 'Acto cambio del Empleado')]</value>
-      <webElementGuid>18010f95-8b60-4eeb-914d-975b26550fe7</webElementGuid>
+      <webElementGuid>492f0c0b-7a1d-4d05-a6a1-29e80127f73c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

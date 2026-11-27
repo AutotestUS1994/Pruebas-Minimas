@@ -4,5 +4,6 @@
    <name>1.1.1-Crear Nueva Hoja de Vida</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>d33e934c-dffd-4224-8cad-cd03af72a490</testCaseGuid>
 </TestCaseEntity>

@@ -4,5 +4,6 @@
    <name>0.1-Login</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>52b9024f-6cd0-46c3-92db-993bb5bc135f</testCaseGuid>
 </TestCaseEntity>

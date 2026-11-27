@@ -6,15 +6,15 @@
    <elementGuidId>0bcdf47b-6825-41ba-bb9a-e393f53139a0</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>//tr[9]/td[2]/select</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//tr[10]/td[2]/select
-</value>
+         <key>CSS</key>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -22,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
-      <webElementGuid>6996417a-8e3f-48a5-9d7b-34ea8762d032</webElementGuid>
+      <webElementGuid>3089efe3-8a26-4c47-bf3d-6cab698138c9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -30,7 +30,7 @@
       <name>id</name>
       <type>Main</type>
       <value>seccion_form:tab:novedaddirecta</value>
-      <webElementGuid>a71f9028-5b29-4a69-bae7-5867c6fd3e66</webElementGuid>
+      <webElementGuid>2eb05947-37d1-442a-8b07-8aa97c868222</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -38,7 +38,7 @@
       <name>name</name>
       <type>Main</type>
       <value>seccion_form:tab:novedaddirecta</value>
-      <webElementGuid>af406351-c6a5-49a8-bc7b-18c2051a3882</webElementGuid>
+      <webElementGuid>22209435-976a-4a9c-8dec-9bd7ca8d6d86</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -46,7 +46,7 @@
       <name>class</name>
       <type>Main</type>
       <value>valor_campo</value>
-      <webElementGuid>82d45f63-c60e-4362-ae9d-51ed6d28a367</webElementGuid>
+      <webElementGuid>9ce86748-2cd0-45f4-a4a6-d0d03efa30be</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -54,7 +54,7 @@
       <name>size</name>
       <type>Main</type>
       <value>1</value>
-      <webElementGuid>7849d77c-b8fd-44d5-b0c0-278d625f21ad</webElementGuid>
+      <webElementGuid>bd8a14bc-6de4-4e9b-b88b-b5e07d12aeef</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -65,7 +65,7 @@
 	Si
 	No
 </value>
-      <webElementGuid>f8654c5d-bbb8-4cee-9bdd-82f9a30cb558</webElementGuid>
+      <webElementGuid>66942878-79f4-4aca-95d1-2fbbe2874394</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;seccion_form:tab:novedaddirecta&quot;)</value>
-      <webElementGuid>9d95ab70-3c0b-4092-99f7-80b1d1444e8d</webElementGuid>
+      <webElementGuid>ba096436-ac4c-4a86-8ffa-6c51ac94ae09</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -81,7 +81,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//select[@id='seccion_form:tab:novedaddirecta']</value>
-      <webElementGuid>07e47d07-ffd1-4431-a026-b102c769f0dd</webElementGuid>
+      <webElementGuid>421c0eba-fd50-4466-8956-1ae0b42ac0c4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='seccion_form:tab:j_idt67']/table/tbody/tr[9]/td[2]/select</value>
-      <webElementGuid>2d36390c-4f73-4570-902f-2df4ce1263a6</webElementGuid>
+      <webElementGuid>3581c7b2-1e8d-4929-8cd0-5a25aa6c3bd3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Novedad Directa*'])[1]/following::select[1]</value>
-      <webElementGuid>824b3fbb-cf77-4259-a7b4-5b849faae463</webElementGuid>
+      <webElementGuid>8dd40d50-5aa0-4024-958a-cfa4420558bd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -105,7 +105,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Incluir Anexo*'])[1]/following::select[2]</value>
-      <webElementGuid>8a6068c3-b67d-428f-9f6c-4a2421f47080</webElementGuid>
+      <webElementGuid>3103cf24-6b22-44ac-96d3-802e6551f5d6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -113,7 +113,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Externo'])[1]/preceding::select[1]</value>
-      <webElementGuid>9fdc186b-3a59-4806-ad8b-eeeb7e2bc53f</webElementGuid>
+      <webElementGuid>fbe1a5b3-6ef8-4905-8fc3-8520814b536d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -121,7 +121,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Capture object:'])[1]/preceding::select[1]</value>
-      <webElementGuid>9f1e3ba8-321d-42c4-9267-14241d97d5c3</webElementGuid>
+      <webElementGuid>05b2c33f-b868-4067-b463-42c39f09fcd4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -129,6 +129,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[9]/td[2]/select</value>
-      <webElementGuid>df0897de-aeec-461c-b23f-46979211da01</webElementGuid>
+      <webElementGuid>c73ee09f-e7ab-431a-be65-398447ce2bce</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -4,5 +4,6 @@
    <name>2.2.2-Notificar_Novedades_Hoja_Vida</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>154ee423-0f46-410c-a7c1-f55b763247da</testCaseGuid>
 </TestCaseEntity>

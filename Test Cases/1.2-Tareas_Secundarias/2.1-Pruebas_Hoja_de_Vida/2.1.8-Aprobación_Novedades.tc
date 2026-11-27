@@ -4,5 +4,6 @@
    <name>2.1.8-Aprobación_Novedades</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>2f4ff919-bbf7-4680-be57-3466344927af</testCaseGuid>
 </TestCaseEntity>

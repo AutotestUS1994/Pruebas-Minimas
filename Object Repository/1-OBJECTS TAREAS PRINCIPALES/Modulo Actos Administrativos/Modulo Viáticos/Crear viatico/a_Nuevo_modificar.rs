@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/form[1]/a</value>
+         <value>//*[@id=&quot;form_listadoviaticos:j_idt123&quot;]</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -21,7 +21,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>c4282bbe-9951-44ae-92a1-81f99ace1d83</webElementGuid>
+      <webElementGuid>7d4d752c-59b9-45d9-a94d-6cd827f27282</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -29,7 +29,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_listadoviaticos:j_idt110</value>
-      <webElementGuid>f4bd58a4-86f2-4a5f-ab64-3312dcd317f8</webElementGuid>
+      <webElementGuid>8f4c6f18-a54b-40a4-be0f-bfa42cd2eded</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
-      <webElementGuid>4608d2a2-2f81-4147-811e-c4d58a3ca0ca</webElementGuid>
+      <webElementGuid>65c9eef6-630f-4959-afc7-e50fd70a5199</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-commandlink ui-widget us-boton btn-nuevo</value>
-      <webElementGuid>2328d607-6d08-47c3-a095-2dc692cf5f70</webElementGuid>
+      <webElementGuid>7451c8fb-def5-47ae-9f8f-b8732c1acc37</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:&quot;form_listadoviaticos:j_idt110&quot;,f:&quot;form_listadoviaticos&quot;,u:&quot;areaAplicacion&quot;});return false;</value>
-      <webElementGuid>99151caa-013f-4f8f-bb26-0fd95c5413e3</webElementGuid>
+      <webElementGuid>97ca5149-62dc-4e92-b723-4e0186ecfffe</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +61,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Nuevo</value>
-      <webElementGuid>7c067e5c-7451-40d9-b001-27f9865bf1f1</webElementGuid>
+      <webElementGuid>e86b1fbc-f4ae-4be6-8cce-237a0a55ecca</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_listadoviaticos:j_idt110&quot;)</value>
-      <webElementGuid>8c768b85-7391-4ce9-aedc-c67778f06727</webElementGuid>
+      <webElementGuid>30dcb465-88ad-4bd5-9631-827c7a9b476a</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@id='form_listadoviaticos:j_idt110']</value>
-      <webElementGuid>3905d0b9-eb1d-4766-8bd6-36034bcd6127</webElementGuid>
+      <webElementGuid>787cfff5-03cf-44a1-abbe-08fc0f0a1d4a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//form[@id='form_listadoviaticos']/a</value>
-      <webElementGuid>631d31e2-c1e7-42c0-9c0d-4bbf068c0789</webElementGuid>
+      <webElementGuid>0b8ea0fc-f88a-492f-84f5-c2d65dfaca5e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'Nuevo')]</value>
-      <webElementGuid>7e608a3f-3b22-4910-ad32-9d76f54fb665</webElementGuid>
+      <webElementGuid>6280b4b5-b6ce-4039-9a31-7823a952a8fe</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,7 +101,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Derogada'])[9]/following::a[1]</value>
-      <webElementGuid>40cbafcd-855e-4981-9b5b-d148b1735f5f</webElementGuid>
+      <webElementGuid>75949aca-5850-4547-9cc1-bd7e7bb84b61</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,7 +109,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Diaz Blanco Guisell'])[10]/following::a[1]</value>
-      <webElementGuid>91ba1f90-fecd-4f87-9b1d-7d1351932d38</webElementGuid>
+      <webElementGuid>83874f21-9999-41a1-866c-9c5e07a6c5eb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -117,7 +117,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Viáticos'])[1]/preceding::a[2]</value>
-      <webElementGuid>d004748d-5ca3-4626-b858-7e40bdfe4679</webElementGuid>
+      <webElementGuid>759a945d-9cd9-4a74-83f1-80b48686f5e0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -125,7 +125,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Acción'])[1]/preceding::a[2]</value>
-      <webElementGuid>51cf28eb-ac95-4801-b346-775a9e9c16f4</webElementGuid>
+      <webElementGuid>ec5d2c19-9c40-46b7-a820-3c300cf8aa16</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -133,7 +133,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Nuevo']/parent::*</value>
-      <webElementGuid>712145fe-3b29-4b50-bacd-8fb99625c854</webElementGuid>
+      <webElementGuid>56538177-e587-46ce-b0d7-52772015bace</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -141,7 +141,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>(//a[contains(@href, '#')])[30]</value>
-      <webElementGuid>695f0572-08d0-411c-b917-8901c56ec7cc</webElementGuid>
+      <webElementGuid>7382cace-a384-4a52-b56c-8003615d2fd4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -149,7 +149,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//form/a</value>
-      <webElementGuid>34dfb5e3-f093-4c43-8627-499fd04e7b29</webElementGuid>
+      <webElementGuid>bcf9738e-39b9-4e8b-b101-fb33c8ab4573</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -157,6 +157,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@id = 'form_listadoviaticos:j_idt110' and @href = '#' and (text() = 'Nuevo' or . = 'Nuevo')]</value>
-      <webElementGuid>ac81f992-2ebe-495a-9702-b0f15d89fffd</webElementGuid>
+      <webElementGuid>cc1e97c7-c39f-4c7e-89e7-77906241e934</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
