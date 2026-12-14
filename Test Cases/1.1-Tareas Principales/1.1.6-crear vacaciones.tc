@@ -3,6 +3,21 @@
    <description></description>
    <name>1.1.6-crear vacaciones</name>
    <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>autotestus1994</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>eee2fe25-a88f-4d8f-b30f-0be67e177e98</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>2a4a7e49-3e4e-4947-ad1d-bf7daf27a644</testCaseGuid>
 </TestCaseEntity>

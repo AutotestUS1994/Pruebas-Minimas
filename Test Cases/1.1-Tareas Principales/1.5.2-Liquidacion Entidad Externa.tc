@@ -3,6 +3,20 @@
    <description></description>
    <name>1.5.2-Liquidacion Entidad Externa</name>
    <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>autotestus1994</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>eee2fe25-a88f-4d8f-b30f-0be67e177e98</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
    <comment></comment>
    <recordOption>OTHER</recordOption>
    <testCaseGuid>79499b5b-b40b-4217-b70e-aba54c4ac5e8</testCaseGuid>

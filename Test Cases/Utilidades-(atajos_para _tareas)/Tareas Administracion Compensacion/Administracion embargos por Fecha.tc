@@ -3,6 +3,21 @@
    <description></description>
    <name>Administracion embargos por Fecha</name>
    <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>autotestus1994</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>eee2fe25-a88f-4d8f-b30f-0be67e177e98</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>ec3a2ff3-8adf-494e-8c59-e9bd6d59e409</testCaseGuid>
 </TestCaseEntity>

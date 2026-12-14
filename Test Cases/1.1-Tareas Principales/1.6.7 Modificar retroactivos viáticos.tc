@@ -3,6 +3,21 @@
    <description></description>
    <name>1.6.7 Modificar retroactivos viáticos</name>
    <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>autotestus1994</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>eee2fe25-a88f-4d8f-b30f-0be67e177e98</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>c8d69305-69d1-42bd-9228-b57598b354c0</testCaseGuid>
 </TestCaseEntity>

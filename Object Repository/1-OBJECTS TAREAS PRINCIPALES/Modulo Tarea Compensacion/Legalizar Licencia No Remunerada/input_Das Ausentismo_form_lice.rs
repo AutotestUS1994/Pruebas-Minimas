@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//td[2]/table/tbody/tr/td/table/tbody/tr/td/input</value>
+         <value>//input[starts-with(@id,'form_licenciaEmpleado:tabsLicencias:panelLicencia:') and substring-after(@id, ':1:')='idTexto6']</value>
       </entry>
       <entry>
          <key>BASIC</key>
@@ -15,6 +15,7 @@
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -22,6 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
+      <webElementGuid>1c1e0ee1-3f24-411d-9e3e-f4adf369db10</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,6 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>caja_texto</value>
+      <webElementGuid>729064f6-7364-4d99-97ce-f03fb84fef96</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -36,6 +39,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_licenciaEmpleado:diasDisfrute</value>
+      <webElementGuid>30124129-66d4-45b8-844c-5f2e97682248</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -43,6 +47,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>5</value>
+      <webElementGuid>6ae88e5e-eb65-45ae-8108-e967a211c408</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -50,6 +55,7 @@
       <name>name</name>
       <type>Main</type>
       <value>form_licenciaEmpleado:diasDisfrute</value>
+      <webElementGuid>655bdc2b-1df4-425f-bc5e-6ddc2815b575</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -57,6 +63,7 @@
       <name>onkeypress</name>
       <type>Main</type>
       <value>return decimal(event,this.value);</value>
+      <webElementGuid>884722a4-09f1-4a12-8e86-1c9dc3990412</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -64,6 +71,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
+      <webElementGuid>8e9bb3b1-e3cb-4028-9131-20bcf151f46b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,6 +79,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_licenciaEmpleado:diasDisfrute&quot;)</value>
+      <webElementGuid>4f2b519b-16fa-4278-9879-74b1081a1312</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -78,6 +87,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='form_licenciaEmpleado:tabsLicencias:panelLicencia:j_idt2565:1:idTexto6']</value>
+      <webElementGuid>15c44e84-a61a-4af3-998f-7626ab76eb1d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,6 +95,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='form_licenciaEmpleado:tabsLicencias:panelLicencia:j_idt2527']/table[3]/tbody/tr/td/table/tbody/tr/td/table/tbody/tr/td/table/tbody/tr[2]/td[2]/table/tbody/tr/td/table/tbody/tr/td/input</value>
+      <webElementGuid>961590d4-0824-4c51-ad21-71f72cb1f226</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -92,5 +103,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td[2]/table/tbody/tr/td/table/tbody/tr/td/input</value>
+      <webElementGuid>6ad506ae-072c-466d-8eb3-6980c47db566</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -6,14 +6,15 @@
    <elementGuidId>317fc5dd-fe8b-4832-884d-b1112ea79428</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/form[8]/div/div[2]/table/tbody/tr/td/table/tbody/tr[1]/td/table/tbody/tr[2]/td[2]/span/input</value>
+         <key>CSS</key>
       </entry>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/form[8]/div/div[2]/table/tbody/tr/td/table/tbody/tr[1]/td/table/tbody/tr[3]/td[2]/span/input</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>adb5e06a-3565-4c7e-b4e9-4dfd9dfdca9c</webElementGuid>
+      <webElementGuid>720a17ae-fe13-4e2f-922f-25dcb7dcfb40</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -29,7 +30,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_popupViaticoCierreDesembolso:fecha_input</value>
-      <webElementGuid>24259e4c-f6ac-4c73-acc9-cbe43f0121ed</webElementGuid>
+      <webElementGuid>2e6ac886-f8fb-41e2-96a1-dc4b83687147</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +38,7 @@
       <name>name</name>
       <type>Main</type>
       <value>form_popupViaticoCierreDesembolso:fecha_input</value>
-      <webElementGuid>b6ff1f15-58e8-46e4-9c1f-eeb7e5c8ee78</webElementGuid>
+      <webElementGuid>0f4a2836-6e68-46dd-a54a-2d4232006383</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +46,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>de3be359-1c3f-4378-b5a1-0896158c55d7</webElementGuid>
+      <webElementGuid>fb6026d0-a37e-4d96-a4ba-3a01d11fe55f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +54,7 @@
       <name>value</name>
       <type>Main</type>
       <value>01/07/2021</value>
-      <webElementGuid>5cd88e77-c2b5-41f6-9a3b-155baf6d64f4</webElementGuid>
+      <webElementGuid>6dc338fe-b8f9-487a-ba11-0a597ff98c99</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +62,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-inputfield ui-widget ui-state-default ui-corner-all hasDatepicker ui-state-focus</value>
-      <webElementGuid>f32e9a93-81cd-49e9-be02-d59159a7f09d</webElementGuid>
+      <webElementGuid>a4d49154-09fb-416b-9e86-d1427d0dd78b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +70,7 @@
       <name>role</name>
       <type>Main</type>
       <value>textbox</value>
-      <webElementGuid>7edf642d-67be-4538-bf24-dbbc843ef8cc</webElementGuid>
+      <webElementGuid>7dd7259d-c231-46b6-8534-3ee3e9693b6c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +78,7 @@
       <name>aria-disabled</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>8e3b1410-ac06-4f25-ae09-5a9fed4a5dce</webElementGuid>
+      <webElementGuid>66a56c14-28df-4c03-884c-255c062ee983</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -85,7 +86,7 @@
       <name>aria-readonly</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>f1ad52a9-2e65-47c4-87b3-2df1e7826a41</webElementGuid>
+      <webElementGuid>16f349b0-16fc-4ab4-9c8d-d0a7bcd4046c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -93,10 +94,10 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_popupViaticoCierreDesembolso:fecha_input&quot;)</value>
-      <webElementGuid>81181d68-df30-430f-a6af-8e495cc2307a</webElementGuid>
+      <webElementGuid>351c2edc-f298-4dc9-933b-72feeb9f6952</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>

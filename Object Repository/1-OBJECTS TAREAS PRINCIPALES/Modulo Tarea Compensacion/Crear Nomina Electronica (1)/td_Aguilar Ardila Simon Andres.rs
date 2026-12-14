@@ -7,14 +7,14 @@
    <selectorCollection>
       <entry>
          <key>CSS</key>
-         <value></value>
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//tr[2]/td/table/tbody/tr[2]/td/table/tbody/tr/td/div/div/table/tbody/tr/td[3]</value>
+         <value>//td[(text() = 'Aguilar Ardila Simon Andres' or . = 'Aguilar Ardila Simon Andres')]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -22,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>td</value>
-      <webElementGuid>bd2dc1e2-23d4-4a32-918d-86dc063c30ff</webElementGuid>
+      <webElementGuid>11d261a6-2bbc-4b7e-9843-401061009549</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -30,7 +30,7 @@
       <name>role</name>
       <type>Main</type>
       <value>gridcell</value>
-      <webElementGuid>47550169-f0f7-47a8-b461-8b4f04270ebe</webElementGuid>
+      <webElementGuid>ea851061-bd5c-45f9-921c-52fb94eb26ee</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -38,7 +38,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Aguilar Ardila Simon Andres</value>
-      <webElementGuid>51bc551d-de2a-4bd2-85c8-b5f89ca86cbe</webElementGuid>
+      <webElementGuid>810127fb-d8d4-4466-ad11-f8ba26667e2d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -46,10 +46,10 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;j_idt96:tabla_detalle_data&quot;)/tr[@class=&quot;ui-widget-content ui-datatable-even ui-datatable-selectable fila_tabla_ace ui-state-hover&quot;]/td[3]</value>
-      <webElementGuid>b4541d04-fc25-4e95-902d-676732b0996c</webElementGuid>
+      <webElementGuid>b910eaff-af31-447e-8db6-18bb036582a6</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:idRelative</name>
       <type>Main</type>

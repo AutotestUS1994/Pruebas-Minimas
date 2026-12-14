@@ -3,6 +3,21 @@
    <description></description>
    <name>1.2.2-Legalizar licencia No Remunerada</name>
    <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>autotestus1994</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>eee2fe25-a88f-4d8f-b30f-0be67e177e98</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>40a201d8-40e2-48b7-a2be-6a8b6b2275a6</testCaseGuid>
 </TestCaseEntity>

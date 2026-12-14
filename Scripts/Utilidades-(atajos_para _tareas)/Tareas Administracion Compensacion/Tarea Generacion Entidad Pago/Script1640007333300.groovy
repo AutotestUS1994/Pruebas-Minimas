@@ -16,14 +16,17 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.callTestCase(findTestCase('0-Login/0.1-Login'), [:], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Generacion Entidad Pago/input_Ir_nav_t66_input'), 
-    0)
-
-WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Generacion Entidad Pago/input_Ir_nav_t66_input'), 
-    'Generacion Entidad Pago (com)')
-
-WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Generacion Entidad Pago/span_Generacion Entidad Pago (com)'), 
-    0)
-
-WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Generacion Entidad Pago/span_Generacion Entidad Pago (com)'))
-
+WebUI.callTestCase(findTestCase('0-Login/0.3-Selector-tareas'), [('nombreTarea') : 'Generacion Entidad Pago (com)'], FailureHandling.STOP_ON_FAILURE)
+//
+//
+//WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Generacion Entidad Pago/input_Ir_nav_t66_input'), 
+//    0)
+//
+//WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Generacion Entidad Pago/input_Ir_nav_t66_input'), 
+//    'Generacion Entidad Pago (com)')
+//
+//WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Generacion Entidad Pago/span_Generacion Entidad Pago (com)'), 
+//    0)
+//
+//WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Generacion Entidad Pago/span_Generacion Entidad Pago (com)'))
+//

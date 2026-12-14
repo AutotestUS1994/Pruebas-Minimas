@@ -6,14 +6,15 @@
    <elementGuidId>9ad6db07-b01a-48f7-be9c-2bd62290f163</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//*[@id=&quot;form_listadoviaticos:j_idt123&quot;]</value>
+         <key>CSS</key>
       </entry>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>//*/text()[normalize-space(.)='Nuevo']/parent::*</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>7d4d752c-59b9-45d9-a94d-6cd827f27282</webElementGuid>
+      <webElementGuid>964f1452-d6f5-4899-ab4f-565043be9fb6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -29,7 +30,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_listadoviaticos:j_idt110</value>
-      <webElementGuid>8f4c6f18-a54b-40a4-be0f-bfa42cd2eded</webElementGuid>
+      <webElementGuid>a3b87d27-f60f-407e-8610-e3814208f0c2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +38,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
-      <webElementGuid>65c9eef6-630f-4959-afc7-e50fd70a5199</webElementGuid>
+      <webElementGuid>05415d16-9406-41e9-bae2-d6020ed0744b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +46,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-commandlink ui-widget us-boton btn-nuevo</value>
-      <webElementGuid>7451c8fb-def5-47ae-9f8f-b8732c1acc37</webElementGuid>
+      <webElementGuid>8519d6db-12e4-42cb-87dd-d1faddf5d615</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +54,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:&quot;form_listadoviaticos:j_idt110&quot;,f:&quot;form_listadoviaticos&quot;,u:&quot;areaAplicacion&quot;});return false;</value>
-      <webElementGuid>97ca5149-62dc-4e92-b723-4e0186ecfffe</webElementGuid>
+      <webElementGuid>664c7695-fefe-431c-a328-eed8e1eace7b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +62,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Nuevo</value>
-      <webElementGuid>e86b1fbc-f4ae-4be6-8cce-237a0a55ecca</webElementGuid>
+      <webElementGuid>d830cb2d-8452-4be1-9a69-bc6262d0c154</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,10 +70,10 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_listadoviaticos:j_idt110&quot;)</value>
-      <webElementGuid>30dcb465-88ad-4bd5-9631-827c7a9b476a</webElementGuid>
+      <webElementGuid>df9456f4-825e-4ad4-b8df-57bd161a6447</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>

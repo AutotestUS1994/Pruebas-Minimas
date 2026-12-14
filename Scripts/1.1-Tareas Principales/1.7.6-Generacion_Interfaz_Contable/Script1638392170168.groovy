@@ -40,10 +40,12 @@ String Navegador = DriverFactory.getExecutedBrowser()
 
 println(Navegador)
 
-WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Generacion_Interfaz_Contable/input_Generacion Interfaz_form_templatej_idt24_input'), 
-    'Generacion Interfaz')
+WebUI.callTestCase(findTestCase('0-Login/0.3-Selector-tareas'), [('nombreTarea') : 'Generacion interfaz (com)'], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Generacion_Interfaz_Contable/li_Generacion interfaz (com)'))
+//WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Generacion_Interfaz_Contable/input_Generacion Interfaz_form_templatej_idt24_input'), 
+//    'Generacion interfaz (com)')
+//
+//WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Generacion_Interfaz_Contable/li_Generacion interfaz (com)'))
 
 WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Generacion_Interfaz_Contable/span_INTERFAZ PROVISIONES'))
 
@@ -156,13 +158,11 @@ String Archivo = 'Reporte.pdf'
 
 String Archivo1 = 'Reporte.xlsx'
 
-
-
 def Systema() {
     String RutaA = System.getProperty('os.name')
 }
 
-boolean archivoDescargado(String rutaA, String Archivo, String Archivo1, Navegador) {
+boolean archivoDescargado(String rutaA, String Archivo, String Archivo1, def Navegador) {
     WebUI.delay(2)
 
     File dir = new File(rutaA)
@@ -182,33 +182,37 @@ boolean archivoDescargado(String rutaA, String Archivo, String Archivo1, Navegad
             }
         }
     }
-	println(Navegador)
-    if(Navegador != 'Firefox'){
-    File dir1 = new File(rutaA)
+    
+    println(Navegador)
 
-    File[] dirContenidos1 = dir1.listFiles()
+    if (Navegador != 'Firefox') {
+        File dir1 = new File(rutaA)
 
-    System.out.println(dirContenidos1)
-	
-    for (int i = 0; i < dirContenidos1.length; i++) {
-        if ((dirContenidos1[i]).getName().equals(Archivo)) {
-            if ((dirContenidos1[i]).isFile()) {
-                (dirContenidos1[i]).delete()
+        File[] dirContenidos1 = dir1.listFiles()
 
-                String ResultF1 = 'prueba ok'
+        System.out.println(dirContenidos1)
 
-                System.out.println(ResultF1)
+        for (int i = 0; i < dirContenidos1.length; i++) {
+            if ((dirContenidos1[i]).getName().equals(Archivo)) {
+                if ((dirContenidos1[i]).isFile()) {
+                    (dirContenidos1[i]).delete()
 
-                WebUI.closeBrowser()
+                    String ResultF1 = 'prueba ok'
 
-                return true
+                    System.out.println(ResultF1)
+
+                    WebUI.closeBrowser()
+
+                    return true
+                }
             }
         }
+        
+        return false
+        
+        WebUI.acceptAlert()
+    } else {
+        return true
     }
-    
-    return false
-    
-    WebUI.acceptAlert()
-    }else{return true}
 }
 

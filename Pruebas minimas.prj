@@ -7,9 +7,8 @@
    <freeLicense>true</freeLicense>
    <migratedVersion>5.9.0</migratedVersion>
    <modifiedEdition>ENTERPRISE</modifiedEdition>
-   <modifiedVersion>10.4.3</modifiedVersion>
+   <modifiedVersion>11.8.0</modifiedVersion>
    <pageLoadTimeout>0</pageLoadTimeout>
-   <projectFileLocation>C:\Users\Sonar\Documents\GitHub\Pruebas-Minimas\Pruebas minimas.prj</projectFileLocation>
    <sourceContent>
       <sourceFolderList>
          <sourceFolderConfiguration>
@@ -29,5 +28,5 @@
       </systemFolderList>
    </sourceContent>
    <timeStampInProperties>true</timeStampInProperties>
-   <type>GENERIC</type>
+   <type>WEBUI</type>
 </Project>

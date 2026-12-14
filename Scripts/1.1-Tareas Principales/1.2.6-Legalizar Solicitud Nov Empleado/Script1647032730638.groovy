@@ -39,13 +39,8 @@ if (WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/M
 } else {
     WebUI.callTestCase(findTestCase('1.1-Tareas Principales/1.2.3-Legalizar Licencia Remunerada'), [:], FailureHandling.STOP_ON_FAILURE)
 
-    WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Aplicacion Nov. Empleado/input_Listado Hojas De Vida_form_templatej_idt24_input'), 
-        'Aplicacion Nov. Empleado (com)')
-
-    WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Legalizar Solicitud Nov Empelado/span_legalizar solicitud nov emp'), 
-        0)
-
-    WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Legalizar Solicitud Nov Empelado/span_legalizar solicitud nov emp'))
+    WebUI.callTestCase(findTestCase('0-Login/0.3-Selector-tareas'), [('nombreTarea') : 'Aplicacion Nov. Empleado (com)'], 
+        FailureHandling.STOP_ON_FAILURE)
 
     WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Legalizar Solicitud Nov Empelado/a_Ausentismo_Por Autorizar'), 
         0)
@@ -102,8 +97,6 @@ String Alerta = WebUI.getText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modul
 WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Legalizar Solicitud Nov Empelado/a_Continuar'))
 
 if (Alerta == 'Se ha realizado el proceso') {
-    
-
     WebUI.closeBrowser()
 } else if (Alerta == 'Realizado proceso...') {
     WebUI.closeBrowser()

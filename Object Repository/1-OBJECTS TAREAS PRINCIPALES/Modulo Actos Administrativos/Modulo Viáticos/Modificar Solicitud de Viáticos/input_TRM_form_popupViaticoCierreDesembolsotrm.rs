@@ -6,14 +6,16 @@
    <elementGuidId>faabeaf5-ccf8-45aa-842b-7346d57d613b</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//tr[3]/td[2]/input</value>
+         <key>CSS</key>
       </entry>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>//tr[4]/td[2]/input&#xd;
+</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,6 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
+      <webElementGuid>e9f2f2a1-1ac0-4c51-89db-12761606e203</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -28,6 +31,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_popupViaticoCierreDesembolso:trm</value>
+      <webElementGuid>d589edf7-e486-4262-ab2e-50f43a87ae71</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,6 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
+      <webElementGuid>d5a25192-fbcd-4159-b99c-301e3bea8bc5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -42,6 +47,7 @@
       <name>name</name>
       <type>Main</type>
       <value>form_popupViaticoCierreDesembolso:trm</value>
+      <webElementGuid>185cfa55-2d5f-40d5-9b41-dd6d5c25bf10</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,6 +55,7 @@
       <name>value</name>
       <type>Main</type>
       <value>5</value>
+      <webElementGuid>801eec4e-2f6a-47a6-bb3d-32c9a80e413a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -56,6 +63,7 @@
       <name>class</name>
       <type>Main</type>
       <value>valor_campo_estandar</value>
+      <webElementGuid>9bb1562f-3d9c-4ff0-9b72-5fa605293418</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,6 +71,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>20</value>
+      <webElementGuid>e1a412a9-a64e-4463-ac92-1d999251a1cf</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -70,6 +79,7 @@
       <name>onkeypress</name>
       <type>Main</type>
       <value>return decimal(event,this.value);</value>
+      <webElementGuid>371e95c5-7eaf-4086-95a2-e6a865195de5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,13 +87,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_popupViaticoCierreDesembolso:trm&quot;)</value>
+      <webElementGuid>98a1a54a-59f1-40e3-b7c6-15f8eb35f4c0</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='form_popupViaticoCierreDesembolso:trm']</value>
+      <webElementGuid>f1bf22e1-2658-42f5-9e71-16563b7709b4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +103,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='form_popupViaticoCierreDesembolso:j_idt430_content']/table/tbody/tr/td/table/tbody/tr/td/table/tbody/tr[3]/td[2]/input</value>
+      <webElementGuid>ffcb6c33-41ce-4523-a9dd-13b04ddb9b6c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -98,5 +111,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[3]/td[2]/input</value>
+      <webElementGuid>435ed278-e804-4c68-abdb-ee58f9661545</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

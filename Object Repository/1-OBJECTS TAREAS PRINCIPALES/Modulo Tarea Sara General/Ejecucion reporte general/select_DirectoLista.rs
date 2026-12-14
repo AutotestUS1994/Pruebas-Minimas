@@ -6,14 +6,16 @@
    <elementGuidId>593908bc-cada-4488-8fd1-190d422cb9e4</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//select</value>
+         <key>CSS</key>
       </entry>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>&#xd;
+//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/form[4]/div/div[2]/div[2]/table[1]/tbody/tr[3]/td[2]/select</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,6 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
+      <webElementGuid>49eac86e-6fb4-49d9-bdf2-653bc801bb4c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -28,6 +31,7 @@
       <name>id</name>
       <type>Main</type>
       <value>formPopUpEntradaReporte:tipo</value>
+      <webElementGuid>4bde8bc9-2af7-4794-a253-8ba963699095</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,6 +39,7 @@
       <name>name</name>
       <type>Main</type>
       <value>formPopUpEntradaReporte:tipo</value>
+      <webElementGuid>72f2faba-b20f-4377-9e02-c0b6c45949bd</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +47,7 @@
       <name>class</name>
       <type>Main</type>
       <value>valor_campo_estandar</value>
+      <webElementGuid>c41c13e9-d261-49f4-9fee-9359f1faa45f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,6 +55,7 @@
       <name>size</name>
       <type>Main</type>
       <value>1</value>
+      <webElementGuid>800de35a-839b-44e1-8d26-aa401eb77f8e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -56,6 +63,7 @@
       <name>onchange</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:this,e:&quot;change&quot;,f:&quot;formPopUpEntradaReporte&quot;,p:&quot;formPopUpEntradaReporte:panelDatos&quot;,u:&quot;formPopUpEntradaReporte:panelDatos&quot;});</value>
+      <webElementGuid>e4d7d97a-623c-4449-9f3e-98df3492293f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -65,6 +73,7 @@
       <value>	Directo
 	Lista
 </value>
+      <webElementGuid>b8d3298f-f4e8-438b-a6f3-2e2389eaac35</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -72,13 +81,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;formPopUpEntradaReporte:tipo&quot;)</value>
+      <webElementGuid>92532bc7-dc9f-4a77-bc5c-b8a6a1c30da3</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//select[@id='formPopUpEntradaReporte:tipo']</value>
+      <webElementGuid>7045d630-44c3-417b-b5d9-004e0babf81a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -86,6 +97,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//table[@id='formPopUpEntradaReporte:panelDatos']/tbody/tr[3]/td[2]/select</value>
+      <webElementGuid>73ce9ec7-5d4c-4bc3-b55f-0fcf11ca9498</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,6 +105,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Parámetro *'])[1]/following::select[1]</value>
+      <webElementGuid>2cc5ccb2-703b-4a5a-a5a6-f57b5fd1d859</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -100,6 +113,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Tipo Dato *'])[1]/preceding::select[1]</value>
+      <webElementGuid>c616bf89-f19f-4f4c-be68-c7b62b7119c6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -107,6 +121,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Valor Por Defecto'])[2]/preceding::select[2]</value>
+      <webElementGuid>33dc63d0-1be4-4afb-91e3-c91fba195fa7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -114,6 +129,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//select</value>
+      <webElementGuid>f7e6ed1c-2222-4f21-9aa0-f07b7634c99e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -125,5 +141,6 @@
 ' or . = '	Directo
 	Lista
 ')]</value>
+      <webElementGuid>a29c1fa1-4b16-4767-b001-13bca2eb8f8f</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

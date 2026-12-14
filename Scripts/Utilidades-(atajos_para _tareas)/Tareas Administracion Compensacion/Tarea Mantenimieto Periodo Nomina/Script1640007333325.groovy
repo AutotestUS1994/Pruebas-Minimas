@@ -17,15 +17,15 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
 
 WebUI.callTestCase(findTestCase('0-Login/0.1-Login'), [:], FailureHandling.STOP_ON_FAILURE)
-
-WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Mantenimieto Periodo Nomina/input_Actos Administrativos_form_templatej_idt24_input'), 
-    GlobalVariable.G_TimeOut)
-
-WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Mantenimieto Periodo Nomina/input_Actos Administrativos_form_templatej_idt24_input'), 
-    'Mantenimiento Periodo')
-
-WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Mantenimieto Periodo Nomina/span_Mantenimiento Periodo'), 
-    0)
-
-WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Mantenimieto Periodo Nomina/span_Mantenimiento Periodo'))
+WebUI.callTestCase(findTestCase('0-Login/0.3-Selector-tareas'), [('nombreTarea') : 'Mantenimiento Periodo Nomina (com)'], FailureHandling.STOP_ON_FAILURE)
+//WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Mantenimieto Periodo Nomina/input_Actos Administrativos_form_templatej_idt24_input'), 
+//    GlobalVariable.G_TimeOut)
+//
+//WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Mantenimieto Periodo Nomina/input_Actos Administrativos_form_templatej_idt24_input'), 
+//    'Mantenimiento Periodo')
+//
+//WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Mantenimieto Periodo Nomina/span_Mantenimiento Periodo'), 
+//    0)
+//
+//WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Tarea Mantenimieto Periodo Nomina/span_Mantenimiento Periodo'))
 

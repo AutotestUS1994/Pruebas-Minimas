@@ -28,29 +28,32 @@ import java.io.File as File
 import org.openqa.selenium.Capabilities as Capabilities
 import java.awt.*
 import com.kms.katalon.core.configuration.RunConfiguration as RunConfiguration
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
 
-def Systema() {
-	String RutaA = System.getProperty('os.name')
-}
 String RutaA = Systema()
 
-if(RutaA == 'Windows 10') {
-	def rutaW = (System.getProperty('user.home')+'/Downloads/')
-	rutaW = rutaW.replace('/','\\')
-	println("ESTA ES LA RUTA"+ rutaW)
-	RutaA = rutaW
-}
-else if (RutaA == 'Linux') {
-	def rutaW = (System.getProperty('user.home')+'/Descargas/')
-	
-	println("ESTA ES LA RUTA"+ rutaW)
-	RutaA = rutaW
-}
-else {RutaA = 'ERROR'
-	WebUI.acceptAlert()
+if (RutaA == 'Windows 10') {
+    def rutaW = System.getProperty('user.home') + '/Downloads/'
+
+    rutaW = rutaW.replace('/', '\\')
+
+    println('ESTA ES LA RUTA' + rutaW)
+
+    RutaA = rutaW
+} else if (RutaA == 'Linux') {
+    def rutaW = System.getProperty('user.home') + '/Descargas/'
+
+    println('ESTA ES LA RUTA' + rutaW)
+
+    RutaA = rutaW
+} else {
+    RutaA = 'ERROR'
+
+    WebUI.acceptAlert()
 }
 
 String rutaA = RutaA
+
 println(rutaA)
 
 String Archivo = 'Liquidación_Entidades_Externa.csv'
@@ -63,17 +66,21 @@ String Archivo3 = 'Liquidación_Entidades_Externa(1).csv'
 
 WebUI.callTestCase(findTestCase('Utilidades-(atajos_para _tareas)/Modulos/Modulo Administracion Compensacion'), [:], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Liquidacion Entidad Externa/input_Ir_nav_t66_input'), 
-    0)
+WebUI.callTestCase(findTestCase('0-Login/0.3-Selector-tareas'), [('nombreTarea') : 'Liquidacion Entidad Externa (com)'], 
+    FailureHandling.STOP_ON_FAILURE)
 
-WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Liquidacion Entidad Externa/input_Ir_nav_t66_input'), 
-    'Liquidacion Entidad Externa (com)')
-
-WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Liquidacion Entidad Externa/span_Liquidacion Entidad Externa (com)'), 
-    0)
-
-WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Liquidacion Entidad Externa/span_Liquidacion Entidad Externa (com)'))
-
+//
+//WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Liquidacion Entidad Externa/input_Ir_nav_t66_input'), 
+//    0)
+//
+//WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Liquidacion Entidad Externa/input_Ir_nav_t66_input'), 
+//    'Liquidacion Entidad Externa (com)')
+//
+//WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Liquidacion Entidad Externa/span_Liquidacion Entidad Externa (com)'), 
+//    0)
+//
+//WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Liquidacion Entidad Externa/span_Liquidacion Entidad Externa (com)'))
+//
 WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Liquidacion Entidad Externa/span_Traer'))
 
 WebUI.selectOptionByIndex(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Liquidacion Entidad Externa/select_--Seleccione--APORTE AF'), 
@@ -113,45 +120,54 @@ WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensaci
 
 //detectar y eliminar archivo
 WebUI.delay(1)
-Assert.assertTrue(archivoDescargado(rutaA, Archivo, Archivo1,Archivo2,Archivo3))
 
-boolean archivoDescargado(String RutaA, String Archivo, String Archivo1,String Archivo2,String Archivo3) {
+Assert.assertTrue(archivoDescargado(rutaA, Archivo, Archivo1, Archivo2, Archivo3))
+
+def Systema() {
+    String RutaA = System.getProperty('os.name')
+}
+
+boolean archivoDescargado(String RutaA, String Archivo, String Archivo1, String Archivo2, String Archivo3) {
     File dir = new File(RutaA)
 
     File[] dirContentenidos = dir.listFiles()
-	
+
     for (int i = 0; i < dirContentenidos.length; i++) {
         if ((dirContentenidos[i]).getName().equals(Archivo)) {
             (dirContentenidos[i]).delete()
 
             String ResultF0 = 'PRUEBA OK'
-        }}
-	for (int i = 0; i < dirContentenidos.length; i++) {
-		if ((dirContentenidos[i]).getName().equals(Archivo1)) {
-			(dirContentenidos[i]).delete()
-			
-			String ResultF2 = 'PRUEBA OK'
-		}
-	}
+        }
+    }
+    
+    for (int i = 0; i < dirContentenidos.length; i++) {
+        if ((dirContentenidos[i]).getName().equals(Archivo1)) {
+            (dirContentenidos[i]).delete()
 
-	for (int i = 0; i < dirContentenidos.length; i++) {
-		WebUI.delay(2)
+            String ResultF2 = 'PRUEBA OK'
+        }
+    }
+    
+    for (int i = 0; i < dirContentenidos.length; i++) {
+        WebUI.delay(2)
+
         if ((dirContentenidos[i]).getName().equals(Archivo2)) {
             (dirContentenidos[i]).delete()
 
             String ResultF = 'PRUEBA OK'
-			
+
+            WebUI.closeBrowser()
+
+            return true
+        } else if ((dirContentenidos[i]).getName().equals(Archivo3)) {
+            (dirContentenidos[i]).delete()
+
+            String ResultF = 'PRUEBA OK'
+
             WebUI.closeBrowser()
 
             return true
         }
-		else if((dirContentenidos[i]).getName().equals(Archivo3)) {
-			(dirContentenidos[i].delete())
-			String ResultF = 'PRUEBA OK'
-			
-			WebUI.closeBrowser()
-			return true
-		}
     }
     
     return false

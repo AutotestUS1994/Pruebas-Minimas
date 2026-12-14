@@ -19,10 +19,13 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.callTestCase(findTestCase('0-Login/0.1-Login'), [:], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Listado Hojas de Vida/Secciones_hoja_de_vida/input_Listado Hojas De Vida_form_templatej_idt24_input'), 
-    'Listado Hojas de vida (hoj)')
+WebUI.callTestCase(findTestCase('0-Login/0.3-Selector-tareas'), [('nombreTarea') : 'Listado Hojas de vida (hoj)'], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Listado Hojas de Vida/Secciones_hoja_de_vida/span_Listado Hojas de Vida'))
+
+//WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Listado Hojas de Vida/Secciones_hoja_de_vida/input_Listado Hojas De Vida_form_templatej_idt24_input'), 
+//    'Listado Hojas de vida (hoj)')
+//
+//WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Listado Hojas de Vida/Secciones_hoja_de_vida/span_Listado Hojas de Vida'))
 
 WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Listado Hojas de Vida/Secciones_hoja_de_vida/input_Identificacin_listado_hojaVidaj_idt68'), 
     '80769954')

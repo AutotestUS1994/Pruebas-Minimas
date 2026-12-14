@@ -4,5 +4,6 @@
    <name>1.2.1-Reversar Vacaciones</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>2ac588d4-3cf4-4dd7-bfef-10861949c1bf</testCaseGuid>
 </TestCaseEntity>

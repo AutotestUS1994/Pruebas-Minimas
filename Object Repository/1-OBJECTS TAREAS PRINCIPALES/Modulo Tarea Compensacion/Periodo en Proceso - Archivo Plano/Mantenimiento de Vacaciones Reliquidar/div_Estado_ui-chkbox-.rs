@@ -6,15 +6,16 @@
    <elementGuidId>3fe8843f-0de6-494e-9ef2-0cdc6d7bed7a</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//div/table/tbody/tr/td/div/div[2]</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>div.ui-chkbox-box.ui-widget.ui-corner-all.ui-state-default</value>
       </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//body/div[1]/div[4]/div/table/tbody/tr[3]/td/table/tbody/tr/td/div/form[1]/table/tbody/tr/td/table/tbody/tr[1]/td/div/div[1]/table/thead/tr/th[1]/span/table/tbody/tr/td[1]/div/a</value>
+      </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -22,6 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
+      <webElementGuid>26678091-5b07-4c5e-a88f-6c5c34283931</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,6 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-chkbox-box ui-widget ui-corner-all ui-state-default</value>
+      <webElementGuid>a60bbdc8-0d2c-462d-a549-7abadd19b577</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -36,13 +39,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_mantenimientoVacacion:tabla_entrada:0:j_idt97&quot;)/div[@class=&quot;ui-chkbox-box ui-widget ui-corner-all ui-state-default&quot;]</value>
+      <webElementGuid>1b69e862-d3cb-475f-a8b3-54a1dfbde1b4</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='form_mantenimientoVacacion:tabla_entrada:0:j_idt97']/div[2]</value>
+      <webElementGuid>75fc964f-603e-49d1-beea-46a4dae37170</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -50,6 +55,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Estado'])[2]/following::div[3]</value>
+      <webElementGuid>4101ccb0-7527-452f-8fda-76e68ee24421</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -57,6 +63,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Tipo Periodo'])[2]/following::div[3]</value>
+      <webElementGuid>a6d609bd-4bb9-489e-a209-b3f5f525ff8e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -64,6 +71,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='No Cerrada'])[2]/preceding::div[1]</value>
+      <webElementGuid>58e6bc2e-c934-45a3-8f5e-333d6052a94b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,5 +79,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div/table/tbody/tr/td/div/div[2]</value>
+      <webElementGuid>bd4bbf4c-491f-4000-ba47-1bf1294d99e8</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

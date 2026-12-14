@@ -10,10 +10,11 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//tbody[@id='form_popupprogramacionviaticos:planesInversion_data']/tr[2]/td[2]</value>
+         <value>//*/text()[normalize-space(.)='123']/parent::*</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>td</value>
-      <webElementGuid>d9851d6a-06f3-435a-98e8-2d6c83099fbe</webElementGuid>
+      <webElementGuid>6d878cd1-0bce-4417-acb2-be754916e267</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,7 +30,7 @@
       <name>role</name>
       <type>Main</type>
       <value>gridcell</value>
-      <webElementGuid>4d621749-d724-41ad-b37b-d8f94a0adf7a</webElementGuid>
+      <webElementGuid>c35ca95c-0fcb-4e4e-8633-a2eebba2241d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +38,7 @@
       <name>text</name>
       <type>Main</type>
       <value>123</value>
-      <webElementGuid>894de14d-3cef-497a-a623-8c06ef6acfa1</webElementGuid>
+      <webElementGuid>c778e580-7ad7-46b7-9193-a9592896954c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,10 +46,10 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_popupprogramacionviaticos:planesInversion_data&quot;)/tr[@class=&quot;ui-widget-content ui-datatable-odd ui-datatable-selectable fila_tabla_ace&quot;]/td[2]</value>
-      <webElementGuid>ece68afe-6b47-44a3-a36e-c34aa7f43cf1</webElementGuid>
+      <webElementGuid>1c80add6-fb57-40ff-9249-8773d6d275da</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:idRelative</name>
       <type>Main</type>

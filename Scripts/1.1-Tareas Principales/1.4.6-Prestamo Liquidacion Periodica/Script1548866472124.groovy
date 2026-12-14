@@ -47,11 +47,13 @@ while (WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/
         1)) {
         WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Prestamo Liquidacion Periodica/a_Aceptar'))
 
-        WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Prestamo Liquidacion Periodica/input_Empresa 1_form_templatej_idt24_input'), 
-            'Liquidacion nomina (com)')
+        WebUI.callTestCase(findTestCase('0-Login/0.3-Selector-tareas'), [('nombreTarea') : 'Liquidacion Nomina (com)'], 
+            FailureHandling.STOP_ON_FAILURE)
 
-        WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Prestamo Liquidacion Periodica/span_Liquidacion Nomina'))
-
+        //        WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Prestamo Liquidacion Periodica/input_Empresa 1_form_templatej_idt24_input'), 
+        //            'Liquidacion nomina (com)')
+        //
+        //        WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Prestamo Liquidacion Periodica/span_Liquidacion Nomina'))
         WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Prestamo Liquidacion Periodica/a_Periodo Nomina_LiquidacionNominaj_idt68'))
 
         WebUI.selectOptionByIndex(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Prestamo Liquidacion Periodica/select_--  Seleccione  --Periodo CerradoPeriodo en Proceso'), 

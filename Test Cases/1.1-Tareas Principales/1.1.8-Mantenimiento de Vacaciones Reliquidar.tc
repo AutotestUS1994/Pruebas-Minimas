@@ -3,6 +3,21 @@
    <description></description>
    <name>1.1.8-Mantenimiento de Vacaciones Reliquidar</name>
    <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>autotestus1994</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>eee2fe25-a88f-4d8f-b30f-0be67e177e98</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>3fd365bc-dae5-4492-bb1d-b64381f86a35</testCaseGuid>
 </TestCaseEntity>

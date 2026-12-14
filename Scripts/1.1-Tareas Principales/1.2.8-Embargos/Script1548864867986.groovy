@@ -57,8 +57,6 @@ WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensaci
 String Alerta = WebUI.getText(findTestObject('3-OBJECTS UTILIDADES/Alerta/Alerta'))
 
 if (Alerta == 'Se modifico el registro satisfactoriamente') {
-    
-
     WebUI.closeBrowser()
 } else {
     WebUI.acceptAlert()

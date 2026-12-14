@@ -6,15 +6,15 @@
    <elementGuidId>7755a2dd-980d-48fc-b3ce-d3f22827d8b0</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//a[@id='popupConfirmacionDialog:j_idt550']</value>
+         <key>CSS</key>
       </entry>
       <entry>
-         <key>CSS</key>
-         <value></value>
+         <key>XPATH</key>
+         <value>//*/text()[normalize-space(.)='Aceptar']/parent::*</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -22,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>f5ba2d22-22f9-403f-8c95-e35366a7c963</webElementGuid>
+      <webElementGuid>d372d7ad-d447-4f6a-b539-af7c9c2f9619</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -30,7 +30,7 @@
       <name>id</name>
       <type>Main</type>
       <value>popupConfirmacionDialog:j_idt550</value>
-      <webElementGuid>cf8cb0e7-6c3d-4779-9b1e-5387e8fd5d28</webElementGuid>
+      <webElementGuid>ecbf5186-2a55-497e-86a6-48720fafc65e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -38,7 +38,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
-      <webElementGuid>695041cb-eef5-4aae-a762-d846867553a5</webElementGuid>
+      <webElementGuid>27f2717e-24ae-4d3e-b028-936094e47086</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -46,7 +46,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-commandlink ui-widget us-btn-si us-btn-popup</value>
-      <webElementGuid>2f25588a-3ef2-442b-b21b-312560c53ad4</webElementGuid>
+      <webElementGuid>1fe558f5-23c8-4334-84b2-1234cca3c080</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -54,7 +54,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:&quot;popupConfirmacionDialog:j_idt550&quot;,f:&quot;popupConfirmacionDialog&quot;,u:&quot;areaAplicacion&quot;});return false;</value>
-      <webElementGuid>65094430-d184-4e52-bb8e-110030a33064</webElementGuid>
+      <webElementGuid>650c73de-a9ce-4c58-b19f-298ba9ddca12</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -62,7 +62,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Aceptar</value>
-      <webElementGuid>87c6ae0c-a5a6-44fc-93e2-44da58ccc745</webElementGuid>
+      <webElementGuid>e527d1d3-6f1c-4bdb-8724-79d74af475c0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -70,10 +70,10 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;popupConfirmacionDialog:j_idt550&quot;)</value>
-      <webElementGuid>bd2d8085-20cd-4762-8c93-a2e190d6854c</webElementGuid>
+      <webElementGuid>7ab1c958-18cd-4202-a3df-9c935adcd258</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>

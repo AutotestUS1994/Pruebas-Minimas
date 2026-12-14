@@ -6,14 +6,15 @@
    <elementGuidId>7af5ca51-dc35-469e-b9ac-524805f0ee3b</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//*/text()[normalize-space(.)='Cerrar Desembolsar']/parent::*</value>
+         <key>CSS</key>
       </entry>
       <entry>
-         <key>CSS</key>
+         <key>XPATH</key>
+         <value>//form[@id='form_detalleviaticos']//a[normalize-space(.)='Generar y Desembolsar']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,6 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
+      <webElementGuid>45a58ade-cd89-4323-b2ec-7582bef65e29</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -28,6 +30,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_detalleviaticos:j_idt1350</value>
+      <webElementGuid>0be49a39-80d0-4bcc-ae06-146f54a5741a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,6 +38,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#</value>
+      <webElementGuid>86e4538e-9532-4263-a66b-469b0983359c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -42,6 +46,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ui-commandlink ui-widget us-boton us-large btn-aplicar</value>
+      <webElementGuid>2f2a577c-a8c9-4bd1-96b1-cb43bfa5f800</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,6 +54,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>PrimeFaces.ab({s:&quot;form_detalleviaticos:j_idt1350&quot;,f:&quot;form_detalleviaticos&quot;,u:&quot;areaAplicacion&quot;});return false;</value>
+      <webElementGuid>bdfc03f4-d7d3-4177-8b67-d8df6eb4c8f5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -56,6 +62,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Cerrar Desembolsar</value>
+      <webElementGuid>419e2716-9f23-4cfe-8daf-69dcf572f3fd</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,13 +70,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_detalleviaticos:j_idt1350&quot;)</value>
+      <webElementGuid>7a4cdcab-dd27-4e50-800f-408414cca238</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@id='form_detalleviaticos:j_idt1350']</value>
+      <webElementGuid>88e38b9f-7a05-4ae3-ae76-fb3162f5b80e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +86,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='form_detalleviaticos:contenido_tabla']/table/tbody/tr[3]/td/a[5]</value>
+      <webElementGuid>f248b543-f33a-4f24-a417-74d92f2b32de</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -84,6 +94,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'Cerrar Desembolsar')]</value>
+      <webElementGuid>753cab4b-3a7a-4797-8960-21abe2cc0265</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +102,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Modificación Viaticos'])[1]/following::a[5]</value>
+      <webElementGuid>aafa27c2-b4ff-4b77-a58a-4405bcd22010</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -98,6 +110,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='prueba'])[3]/following::a[5]</value>
+      <webElementGuid>0297eca6-7457-4185-809c-f21afb2136b4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -105,6 +118,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Prev'])[1]/preceding::a[1]</value>
+      <webElementGuid>809dd164-9fd1-4ad5-9963-9a2a7c2be56c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -112,6 +126,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Next'])[1]/preceding::a[2]</value>
+      <webElementGuid>640ba415-c85d-49b3-92ab-d034aa426519</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,6 +134,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Cerrar Desembolsar']/parent::*</value>
+      <webElementGuid>5c91ce8e-62c4-4a7c-9cf0-e9ec5675330a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -126,6 +142,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>(//a[contains(@href, '#')])[35]</value>
+      <webElementGuid>3405b7ba-85ec-46ad-9a52-a2c0a2578485</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -133,5 +150,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//a[5]</value>
+      <webElementGuid>9dca31e5-91d8-4144-8ea9-a1b9c63a753f</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
