@@ -20,7 +20,7 @@ WebUI.callTestCase(findTestCase('Utilidades-(atajos_para _tareas)/Tareas Adminis
     [:], FailureHandling.STOP_ON_FAILURE)
 
 WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Dias con Permisos Pasivos Permitidos/input_Identificacin_listadoEmpleadoIdentificacionEmpleado'), 
-    '1234567890')
+    '80097770')
 
 WebUI.sendKeys(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Dias con Permisos Pasivos Permitidos/input_Identificacin_listadoEmpleadoIdentificacionEmpleado'), 
     Keys.chord(Keys.ENTER))
@@ -61,7 +61,7 @@ if (WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/M
         [:], FailureHandling.STOP_ON_FAILURE)
 
     WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Dias con Permisos Pasivos Permitidos/input_Identificacin_listadoEmpleadoIdentificacionEmpleado'), 
-        '1234567890')
+        '80097770')
 
     WebUI.sendKeys(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Dias con Permisos Pasivos Permitidos/input_Identificacin_listadoEmpleadoIdentificacionEmpleado'), 
         Keys.chord(Keys.ENTER))
@@ -166,10 +166,15 @@ WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensa
 WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Dias con Permisos Pasivos Permitidos/textarea_Observacin_form_vacaciones'), 
     'Pruebas sara')
 
-WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Dias con Permisos Pasivos Permitidos/a_Verificar'), 
-    0)
+def botonVerificar = new com.kms.katalon.core.testobject.TestObject('Verificar vacaciones')
+botonVerificar.setSelectorValue(
+    com.kms.katalon.core.testobject.SelectorMethod.XPATH,
+    "//a[starts-with(@id, 'form_vacacionesEmpleado:tabsVacaciones:') and normalize-space(.)='Verificar']"
+)
+botonVerificar.setSelectorMethod(com.kms.katalon.core.testobject.SelectorMethod.XPATH)
 
-WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Dias con Permisos Pasivos Permitidos/a_Verificar'))
+WebUI.waitForElementClickable(botonVerificar, GlobalVariable.G_TimeOut)
+WebUI.click(botonVerificar)
 
 WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Dias con Permisos Pasivos Permitidos/a_Guardar_solicitudes'), 
     0)

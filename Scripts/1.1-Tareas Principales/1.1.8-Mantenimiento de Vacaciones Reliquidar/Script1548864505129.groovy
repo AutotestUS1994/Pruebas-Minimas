@@ -31,7 +31,7 @@ WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensaci
     FailureHandling.STOP_ON_FAILURE)
 
 WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Periodo en Proceso - Archivo Plano/Mantenimiento de Vacaciones Reliquidar/input_Identificacin_form_mantenimientoVacacionj_idt66'), 
-    '1234567890')
+    '80097770')
 
 WebUI.sendKeys(findTestObject('Modulo Tarea Administracion Compensacion/Mantenimiento de Vacaciones Reliquidar/input_Identificacin_form_mante'), 
     Keys.chord(Keys.ENTER))
@@ -52,7 +52,7 @@ if (WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Mod
     WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Periodo en Proceso - Archivo Plano/Mantenimiento de Vacaciones Reliquidar/span_Mantenimiento de Vacaciones tarea'))
 
     WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Periodo en Proceso - Archivo Plano/Mantenimiento de Vacaciones Reliquidar/input_Identificacin_form_mantenimientoVacacionj_idt66'), 
-        '1234567890')
+        '80097770')
 
     WebUI.sendKeys(findTestObject('Modulo Tarea Administracion Compensacion/Mantenimiento de Vacaciones Reliquidar/input_Identificacin_form_mante'), 
         Keys.chord(Keys.ENTER))
@@ -72,10 +72,11 @@ WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modul
 
 WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Periodo en Proceso - Archivo Plano/Mantenimiento de Vacaciones Reliquidar/a_Continuar_Reliquidar'))
 
-if (WebUI.waitForElementVisible(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Periodo en Proceso - Archivo Plano/Mantenimiento de Vacaciones Reliquidar/td_1234567890'), 
-    1)) {
-    String Resultado = 'PRUEBA OK'
-} else {
-    WebUI.acceptAlert()
-}
+def celdaEmpleado = new TestObject('Cédula en el resultado de reliquidación')
+celdaEmpleado.setSelectorValue(
+    com.kms.katalon.core.testobject.SelectorMethod.XPATH,
+    "//td[normalize-space(.)='80097770']"
+)
+celdaEmpleado.setSelectorMethod(com.kms.katalon.core.testobject.SelectorMethod.XPATH)
 
+WebUI.verifyElementVisible(celdaEmpleado, FailureHandling.STOP_ON_FAILURE)

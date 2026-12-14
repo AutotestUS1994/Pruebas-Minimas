@@ -4,5 +4,6 @@
    <name>1.2.3-Legalizar Licencia Remunerada</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>0fc8ce78-9acc-4827-be24-e4a493778774</testCaseGuid>
 </TestCaseEntity>

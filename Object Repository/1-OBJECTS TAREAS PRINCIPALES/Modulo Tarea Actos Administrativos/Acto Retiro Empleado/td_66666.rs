@@ -7,13 +7,14 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//*/text()[normalize-space(.)='354968431354']/parent::*</value>
+         <value>//td[normalize-space(.)='7000101']</value>
       </entry>
       <entry>
          <key>CSS</key>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>true</useRalativeImagePath>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -21,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>td</value>
-      <webElementGuid>b4d08b90-6743-4bde-aba2-6449e9946946</webElementGuid>
+      <webElementGuid>79aaf2eb-4f38-4d41-9e18-572285ae78db</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,7 +30,7 @@
       <name>role</name>
       <type>Main</type>
       <value>gridcell</value>
-      <webElementGuid>43ae80d3-294e-4bee-9fad-9e655286a87a</webElementGuid>
+      <webElementGuid>9bead5eb-c449-4aab-be99-5059d7493f01</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +38,7 @@
       <name>text</name>
       <type>Main</type>
       <value>66666</value>
-      <webElementGuid>a6c63c0d-0c0c-45e2-86e8-4670cd23bda2</webElementGuid>
+      <webElementGuid>7eee6043-2a3c-4ce6-91a3-e86e34ba32e4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +46,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_ActosAdministrativos:tabla_principal_actos_data&quot;)/tr[@class=&quot;ui-widget-content ui-datatable-even ui-datatable-selectable fila_tabla_ace ui-state-hover&quot;]/td[3]</value>
-      <webElementGuid>62a24b0a-eb57-4dbb-8b2c-a17363417333</webElementGuid>
+      <webElementGuid>7528a673-fd85-4db2-8bb2-a29c98624abc</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -53,7 +54,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//tbody[@id='form_ActosAdministrativos:tabla_principal_actos_data']/tr/td[3]</value>
-      <webElementGuid>270469ca-8990-449f-8e02-54eb38561f63</webElementGuid>
+      <webElementGuid>8283d71c-dacd-4942-9d6c-b3257d40ef5c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -61,7 +62,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Terminacion De Contrato'])[1]/following::td[1]</value>
-      <webElementGuid>c0d610ab-4eb4-40a6-9ac0-00650956c59e</webElementGuid>
+      <webElementGuid>e2d86711-2f64-40f6-8943-d6088c32bd61</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,7 +70,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Nomina'])[1]/following::td[2]</value>
-      <webElementGuid>83677846-d338-4f6c-a6ce-e75a28d8a5cb</webElementGuid>
+      <webElementGuid>4f5c7ec2-527a-4954-b0c7-29e295811ca4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +78,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='66666']/parent::*</value>
-      <webElementGuid>c19d86bb-bd39-4158-887c-29749badafd9</webElementGuid>
+      <webElementGuid>abd7910b-fd97-48bf-bf53-af8e97072e4c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +86,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div/div/table/tbody/tr/td[3]</value>
-      <webElementGuid>1b12cd9d-27f4-4694-abcd-dc225edfc88a</webElementGuid>
+      <webElementGuid>5fd69bca-1035-49e5-a255-4ba05c894c03</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,6 +94,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//td[(text() = '66666' or . = '66666')]</value>
-      <webElementGuid>81cf0b6e-eee8-4a72-b5f4-6492a79f4cb4</webElementGuid>
+      <webElementGuid>49985849-2133-492c-aa37-fdb2a92793c6</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

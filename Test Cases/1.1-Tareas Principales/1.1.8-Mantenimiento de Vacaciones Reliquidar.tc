@@ -4,5 +4,6 @@
    <name>1.1.8-Mantenimiento de Vacaciones Reliquidar</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>3fd365bc-dae5-4492-bb1d-b64381f86a35</testCaseGuid>
 </TestCaseEntity>

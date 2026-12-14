@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//td[2]/table/tbody/tr/td/table/tbody/tr/td/input</value>
+         <value>//input[starts-with(@id,'form_licenciaEmpleado:tabsLicencias:panelLicencia:') and substring-after(@id, ':0:')='idTexto6']</value>
       </entry>
       <entry>
          <key>BASIC</key>
@@ -15,6 +15,7 @@
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -22,6 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
+      <webElementGuid>5d100bbb-1e4b-4ffd-a0eb-2c2cbdc402fe</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -29,6 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>caja_texto</value>
+      <webElementGuid>7298d7ee-9e04-4a9b-844a-ba3ac159770e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -36,6 +39,7 @@
       <name>id</name>
       <type>Main</type>
       <value>form_licenciaEmpleado:diasDisfrute</value>
+      <webElementGuid>a15c431b-f752-4bf8-b7bf-8a6adccab9ba</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -43,6 +47,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>5</value>
+      <webElementGuid>8302bbc1-5c1a-42ed-9cfb-5eddc11777d4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -50,6 +55,7 @@
       <name>name</name>
       <type>Main</type>
       <value>form_licenciaEmpleado:diasDisfrute</value>
+      <webElementGuid>cc4b7333-b5ea-41ea-84d7-5fd7b829f2eb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -57,6 +63,7 @@
       <name>onkeypress</name>
       <type>Main</type>
       <value>return decimal(event,this.value);</value>
+      <webElementGuid>f7320800-47de-4bb3-90f5-979f8f71efd9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -64,6 +71,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
+      <webElementGuid>c5a7c673-b2b6-4c61-8d11-8b884c365cb6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,6 +79,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;form_licenciaEmpleado:diasDisfrute&quot;)</value>
+      <webElementGuid>2449ffb9-834b-4ae1-886e-cc18d17d990c</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -78,6 +87,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='form_licenciaEmpleado:diasDisfrute']</value>
+      <webElementGuid>50d0a396-c8dd-493b-a0b3-2715cef031bb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,6 +95,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//table[@id='form_licenciaEmpleado:panelForm']/tbody/tr[3]/td[2]/input</value>
+      <webElementGuid>ae34e336-d470-4c2c-a656-b2d35235995e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -92,6 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Días Ausentismo*'])[1]/following::input[1]</value>
+      <webElementGuid>67d0cf89-6561-43c6-955f-75e8cb5e643b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -99,6 +111,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Fecha Termina'])[1]/following::input[2]</value>
+      <webElementGuid>3f35cfce-992e-43ef-8ab0-27c90c0f67ab</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -106,6 +119,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Horas Adicionales'])[1]/preceding::input[1]</value>
+      <webElementGuid>bb220178-c8ff-429c-8736-3296751819f9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -113,6 +127,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Fecha Salida Nomina'])[1]/preceding::input[2]</value>
+      <webElementGuid>d20ef7d9-bc04-4a15-bc88-8c2b36eacad9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -120,5 +135,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[3]/td[2]/input</value>
+      <webElementGuid>14b26850-ae31-4a66-8cf6-1dcacf957182</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
