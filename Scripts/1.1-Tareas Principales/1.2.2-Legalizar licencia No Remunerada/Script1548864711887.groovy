@@ -121,7 +121,12 @@ WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensa
     '01/01/2021')
 
 //WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Legalizar Licencia No Remunerada/input_Fecha Salida Nomina_form'), 
+<<<<<<< HEAD
 //  '28/02/2021')
+=======
+ //  '28/02/2021')
+
+>>>>>>> 68a7e6d53a3915952745ddf99fa4ec601f173f3f
 WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Legalizar Licencia No Remunerada/textarea_Observacin_form_licen'), 
     'Prueba 2021')
 

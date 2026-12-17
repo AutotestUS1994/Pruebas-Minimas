@@ -175,6 +175,7 @@ WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensa
 WebUI.setText(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Dias con Permisos Pasivos Permitidos/textarea_Observacin_form_vacaciones'), 
     'Pruebas sara')
 
+<<<<<<< HEAD
 def botonVerificar = new TestObject('Verificar vacaciones')
 
 botonVerificar.setSelectorValue(com.kms.katalon.core.testobject.SelectorMethod.XPATH, '//a[starts-with(@id, \'form_vacacionesEmpleado:tabsVacaciones:\') and normalize-space(.)=\'Verificar\']')
@@ -183,6 +184,16 @@ botonVerificar.setSelectorMethod(com.kms.katalon.core.testobject.SelectorMethod.
 
 WebUI.waitForElementClickable(botonVerificar, GlobalVariable.G_TimeOut)
 
+=======
+def botonVerificar = new com.kms.katalon.core.testobject.TestObject('Verificar vacaciones')
+botonVerificar.setSelectorValue(
+    com.kms.katalon.core.testobject.SelectorMethod.XPATH,
+    "//a[starts-with(@id, 'form_vacacionesEmpleado:tabsVacaciones:') and normalize-space(.)='Verificar']"
+)
+botonVerificar.setSelectorMethod(com.kms.katalon.core.testobject.SelectorMethod.XPATH)
+
+WebUI.waitForElementClickable(botonVerificar, GlobalVariable.G_TimeOut)
+>>>>>>> 68a7e6d53a3915952745ddf99fa4ec601f173f3f
 WebUI.click(botonVerificar)
 
 WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Dias con Permisos Pasivos Permitidos/a_Guardar_solicitudes'), 

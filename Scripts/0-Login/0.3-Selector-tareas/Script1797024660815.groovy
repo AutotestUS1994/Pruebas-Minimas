@@ -2,7 +2,10 @@ import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
 import com.kms.katalon.core.testobject.ConditionType
 import com.kms.katalon.core.testobject.TestObject
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+<<<<<<< HEAD
 import org.openqa.selenium.Keys
+=======
+>>>>>>> 68a7e6d53a3915952745ddf99fa4ec601f173f3f
 
 // 1. Despliega y enfoca el input del autocompletado en el header
 WebUI.executeJavaScript('''
@@ -15,6 +18,7 @@ WebUI.executeJavaScript('''
     }
 ''', null)
 
+<<<<<<< HEAD
 // 2. Verifica si hay texto escrito, lo borra y escribe el nombre de la nueva tarea
 TestObject inputBuscador = findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Listado Hojas de Vida/Crear Nueva Hoja de Vida/input_Listado Hojas De Vida_form_templatej_idt24_input')
 WebUI.waitForElementClickable(inputBuscador, 15)
@@ -36,6 +40,11 @@ if (valorActual != null && !valorActual.trim().isEmpty()) {
     ''', null)
 }
 
+=======
+// 2. Escribe el nombre de la tarea recibido desde el Test Case padre
+TestObject inputBuscador = findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Listado Hojas de Vida/Crear Nueva Hoja de Vida/input_Listado Hojas De Vida_form_templatej_idt24_input')
+WebUI.waitForElementClickable(inputBuscador, 15)
+>>>>>>> 68a7e6d53a3915952745ddf99fa4ec601f173f3f
 WebUI.sendKeys(inputBuscador, nombreTarea)
 
 // 3. Selecciona exactamente la opción que coincide con nombreTarea

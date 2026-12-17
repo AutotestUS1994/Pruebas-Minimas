@@ -83,10 +83,19 @@ WebUI.waitForElementClickable(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modul
 WebUI.click(findTestObject('1-OBJECTS TAREAS PRINCIPALES/Modulo Tarea Compensacion/Periodo en Proceso - Archivo Plano/Mantenimiento de Vacaciones Reliquidar/a_Continuar_Reliquidar'))
 
 def celdaEmpleado = new TestObject('Cédula en el resultado de reliquidación')
+<<<<<<< HEAD
 
 celdaEmpleado.setSelectorValue(com.kms.katalon.core.testobject.SelectorMethod.XPATH, '//td[normalize-space(.)=\'80097770\']')
 
 celdaEmpleado.setSelectorMethod(com.kms.katalon.core.testobject.SelectorMethod.XPATH)
 
 WebUI.verifyElementVisible(celdaEmpleado, FailureHandling.STOP_ON_FAILURE)
+=======
+celdaEmpleado.setSelectorValue(
+    com.kms.katalon.core.testobject.SelectorMethod.XPATH,
+    "//td[normalize-space(.)='80097770']"
+)
+celdaEmpleado.setSelectorMethod(com.kms.katalon.core.testobject.SelectorMethod.XPATH)
+>>>>>>> 68a7e6d53a3915952745ddf99fa4ec601f173f3f
 
+WebUI.verifyElementVisible(celdaEmpleado, FailureHandling.STOP_ON_FAILURE)
